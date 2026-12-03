@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,38 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Notificaciones%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Notificaciones · Nuba</span>
+      <!-- réplica simplificada de la pantalla de Notificaciones de la app -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Gestión y control</span>
+          <span class="app-mock-sub">Producción</span>
+          <span class="app-mock-sub">Aprobaciones</span>
+          <span class="app-mock-sub">Reuniones</span>
+          <span class="app-mock-sub app-mock-active">Notificaciones</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--orange-light)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Notificaciones</b><small>Avisos y recordatorios automáticos para el equipo. Apagá los que no te sirvan.</small></div>
+            </div>
+            <div class="app-mock-toggles reveal-stagger in">
+              <div class="tg"><span><b>Instagram desconectado</b><small>Si el token de una marca venció o está por vencer.</small></span><i class="on"></i></div>
+              <div class="tg"><span><b>Aprobaciones pendientes</b><small>Cuántas publicaciones esperan aprobación.</small></span><i class="on"></i></div>
+              <div class="tg"><span><b>Días sin publicar</b><small>Marcas que llevan demasiados días sin publicaciones.</small></span><i class="on"></i></div>
+              <div class="tg"><span><b>Cobro por vencer</b><small>Cada cobro pendiente que está por vencer.</small></span><i></i></div>
+              <div class="tg"><span><b>Tarea por vencer</b><small>Al responsable de cada tarea que vence mañana.</small></span><i class="on"></i></div>
+            </div>
           </div>
         </div>
       </div>
@@ -183,44 +198,54 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Avisos</span>
         <h3>Activá o desactivá cada aviso</h3>
-        <p>Entrá al módulo, prendé o apagá cada tipo de aviso y configurá cada cuántos días querés recibirlo.</p>
+        <p>Ocho avisos automáticos para el equipo, cada uno con su interruptor: Instagram desconectado, aprobaciones pendientes, días sin publicar, cobro por vencer, cobro vencido, sin contenido programado, tarea por vencer y reunión mañana.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del panel de notificaciones, con cada tipo de aviso activado/desactivado -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: panel de notificaciones con cada aviso activado o desactivado</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/notificaciones/avisos.jpg" aria-label="Ampliar captura de los avisos disponibles">
+        <img src="../imagenes/notificaciones/avisos.jpg" alt="Lista de avisos automáticos, cada uno con su interruptor para activarlo o desactivarlo" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
-        <h3>Avisos disponibles</h3>
-        <!-- PENDIENTE: confirmar la lista completa de avisos disponibles -->
-        <p>Instagram desconectado (token vencido o por vencer), aprobaciones pendientes, días sin publicar por marca, cobro por vencer, cobro vencido, sin contenido programado, entre otros.</p>
+        <span class="funcion-feature-tag">Cuándo avisar</span>
+        <h3>Vos elegís cuándo salta cada uno</h3>
+        <p>Con cuántos días de anticipación avisar que vence el token de Instagram o un cobro, cuántos días sin publicar son demasiados y qué tan adelante mirar el contenido programado. Lo que no toques usa el valor de fábrica.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un aviso real recibido (ej. Instagram desconectado o cobro por vencer) -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: un aviso real recibido</span>
-        </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/notificaciones/cuando.jpg" aria-label="Ampliar captura de cuándo avisar">
+        <img src="../imagenes/notificaciones/cuando.jpg" alt="Ajustes de cuándo se dispara cada aviso, con el valor de fábrica de cada uno" loading="lazy" width="1385" height="649">
+      </button>
+    </div>
+
+    <div class="funcion-feature">
+      <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Sin costo de IA</span>
+        <h3>No gastan generaciones</h3>
+        <p>Los avisos y recordatorios los arma el sistema solo, sin IA. Lo único automático que usa IA es el informe mensual de cada marca.</p>
       </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/notificaciones/inicio.jpg" aria-label="Ampliar captura de la pantalla de Notificaciones">
+        <img src="../imagenes/notificaciones/inicio.jpg" alt="Pantalla de Notificaciones con el aviso de que los recordatorios no consumen IA" loading="lazy" width="1385" height="649">
+      </button>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Entrá al módulo y activá o desactivá cada tipo de aviso.</span></li>
-      <li><span>Configurá cada cuántos días querés recibirlo.</span></li>
-      <li><span>Avisos disponibles: Instagram desconectado, aprobaciones pendientes, días sin publicar, cobro por vencer, cobro vencido, sin contenido programado, entre otros.</span></li>
+      <li><span>Entrás al módulo y activás o desactivás cada tipo de aviso.</span></li>
+      <li><span>En «Cuándo avisar» ajustás con cuántos días se dispara cada uno, o dejás el valor de fábrica.</span></li>
+      <li><span>El equipo recibe los avisos solo: Instagram desconectado, aprobaciones pendientes, días sin publicar, cobro por vencer, cobro vencido, sin contenido programado, tarea por vencer y reunión mañana.</span></li>
     </ol>
   </div>
 </section>

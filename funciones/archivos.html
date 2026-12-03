@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,39 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Archivos%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Archivos · Nuba</span>
+      <!-- réplica simplificada de la pantalla "Archivos" de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav">Gestión y control</span>
+          <span class="app-mock-nav app-mock-open">Archivos y docume…</span>
+          <span class="app-mock-sub app-mock-active">Archivos</span>
+          <span class="app-mock-sub">Notas</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--orange-light)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Archivos</b><small>Diseños, imágenes y documentos de tus marcas.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn">Registrar archivo</span></div>
+            </div>
+            <div class="app-mock-files reveal-stagger in">
+              <div class="fdrive"><b>Enlaces de Google Drive</b><span>Fotos de producto</span><span>Contratos</span></div>
+              <div class="frow ffolder"><b>Guiones</b><small>2 archivos</small></div>
+              <div class="frow"><b>reel-lanzamiento_v3.mp4</b><small>55.6 MB</small><i class="t-vid">Video</i></div>
+              <div class="frow"><b>carrusel-novedades-01.jpg</b><small>1.1 MB</small><i class="t-img">Imagen</i></div>
+              <div class="frow"><b>carrusel-novedades-02.jpg</b><small>980 KB</small><i class="t-img">Imagen</i></div>
+              <div class="frow"><b>brief-diciembre.pdf</b><small>240 KB</small><i class="t-doc">Documento</i></div>
+            </div>
           </div>
         </div>
       </div>
@@ -183,49 +199,46 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Archivos</span>
         <h3>Fotos, videos y documentos, por carpeta</h3>
-        <p>Subí tu multimedia ordenada en carpetas. Los videos grandes se suben por partes.</p>
+        <p>Subí tu multimedia ordenada en carpetas, con buscador dentro de cada una. Cada archivo muestra su tipo y su peso, y se abre con un clic. Los videos grandes se suben por partes, y todo queda listo para usar en el Calendario.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de las carpetas de archivos de una marca -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: carpetas de archivos de una marca</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/archivos/lista.jpg" aria-label="Ampliar captura de los archivos de una marca">
+        <img src="../imagenes/archivos/lista.jpg" alt="Archivos de una marca: una carpeta y la lista de videos e imágenes con su tipo y su peso" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Google Drive</span>
         <h3>Links de Drive, sin descargar ni resubir</h3>
-        <p>Sumá links con nombre («Fotos», «Contratos») o elegí archivos de Drive sin descargarlos: ContentOS guarda el link y cada persona lo abre con sus permisos.</p>
+        <p>Al registrar un archivo podés subirlo (uno o varios juntos, por ejemplo todas las slides de un carrusel) o elegirlo de Drive sin descargarlo: ContentOS guarda el link y cada persona lo abre con sus permisos. También podés sumar links con nombre («Fotos», «Contratos») a cada marca.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un link de Drive sumado a una marca -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: link de Google Drive sumado a una marca</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/archivos/registrar.jpg" aria-label="Ampliar captura del formulario para registrar un archivo">
+        <img src="../imagenes/archivos/registrar.jpg" alt="Formulario para registrar un archivo: marca, nombre, subir archivos, elegir de Google Drive, URL y tipo" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Notas</span>
         <h3>Notas como en Word</h3>
-        <p>Escribí documentos con la barra de formato siempre a mano.</p>
+        <p>Escribí guiones, minutas o briefs con la barra de formato siempre a mano: títulos, negrita, cursiva, tamaño, color, alineación y links. Se guardan solas, en las mismas carpetas que tus archivos.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de una nota abierta, con la barra de formato -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: nota con la barra de formato</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/archivos/nota.jpg" aria-label="Ampliar captura de una nota abierta">
+        <img src="../imagenes/archivos/nota.jpg" alt="Nota abierta en el editor, con la barra de formato y el aviso de guardado" loading="lazy" width="1385" height="649">
+      </button>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">

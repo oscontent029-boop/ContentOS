@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,44 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20del%20Informe%20mensual%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Informe mensual · Nuba</span>
+      <!-- réplica simplificada de un informe mensual de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Métricas y reportes</span>
+          <span class="app-mock-sub">Métricas</span>
+          <span class="app-mock-sub">IA de Métricas</span>
+          <span class="app-mock-sub app-mock-active">Informes</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--violet-light)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Ferretería Norte</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Informe 2026/11</b><small>Ferretería Norte</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn app-mock-ghost">↓ Descargar PDF</span></div>
+            </div>
+            <div class="app-mock-inf reveal-stagger in">
+              <div class="k"><b data-count="9840">9.840</b><small>Impresiones</small></div>
+              <div class="k"><b data-count="15230">15.230</b><small>Alcance</small></div>
+              <div class="k"><b data-count="612">612</b><small>Interacciones</small></div>
+              <div class="k"><b data-count="12">12</b><small>Publicaciones</small></div>
+            </div>
+            <div class="app-mock-analisis">
+              <p class="resumen"><b>Análisis IA</b>Noviembre fue el mejor mes del año para Ferretería Norte: los tutoriales en reel sumaron el 60% del alcance y las consultas por mensaje se duplicaron. Las promos de fin de semana tuvieron menos respuesta.</p>
+              <div class="app-mock-quad">
+                <div class="q q-ok"><b>Fortalezas</b><span>✓ Tutoriales con 2x de alcance</span></div>
+                <div class="q q-op"><b>Oportunidades</b><span>→ Más carruseles de «antes y después»</span></div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -175,7 +196,7 @@
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Qué hace</h2>
-    <p>Genera informes específicos de cada marca, en PDF.</p>
+    <p>Arma el informe mensual de cada marca con los números del mes y el análisis de la IA, listo para descargar en PDF y presentarle al cliente.</p>
   </div>
 </section>
 
@@ -183,42 +204,74 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Pedí el informe que necesitás</h3>
-        <p>Elegís la marca y el tipo de informe que necesitás para esa marca.</p>
+        <span class="funcion-feature-tag">Informes</span>
+        <h3>Un informe por mes y por marca</h3>
+        <p>Elegís la marca (y si querés, una de sus estrategias), el mes, y tocás «Generar informe». Toma las publicaciones que salieron ese mes con sus últimos números; si ya había uno, se actualiza. Todos quedan guardados por período, con buscador.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la selección del informe a generar para una marca -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: selección del informe para una marca</span>
-        </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/informes/lista.jpg" aria-label="Ampliar captura de los informes de una marca">
+        <img src="../imagenes/informes/lista.jpg" alt="Informes de una marca por período, con el selector de mes y el botón para generar el informe" loading="lazy" width="1385" height="649">
+      </button>
+    </div>
+
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Listo para presentarle a la marca</h3>
+        <p>Los números del mes y el análisis de la IA en un solo informe, para descargar en PDF.</p>
+      </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0">Números y resumen</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1">Fortalezas y oportunidades</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/informes/informe.jpg" aria-label="Ampliar el informe abierto">
+            <img src="../imagenes/informes/informe.jpg" alt="Informe mensual abierto: impresiones, alcance, interacciones y publicaciones, y el análisis de la IA" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Impresiones, alcance, interacciones y publicaciones del mes, con el resumen de la IA y el botón «Descargar PDF».</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/informes/analisis.jpg" aria-label="Ampliar fortalezas y oportunidades">
+            <img src="../imagenes/informes/analisis.jpg" alt="Fortalezas y oportunidades del mes, cada una apoyada en los números" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Fortalezas y oportunidades apoyadas en los números; más abajo siguen las recomendaciones y las alertas.</figcaption>
+        </figure>
       </div>
     </div>
 
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
-        <h3>Descargalo en PDF, con tu marca</h3>
-        <p>Si tenés marca propia, el PDF sale con el logo y el color de tu agencia.</p>
+    <div class="funcion-pair">
+      <div class="funcion-feature funcion-feature-card">
+        <div class="funcion-feature-text">
+          <span class="funcion-feature-tag">Automático</span>
+          <h3>Se genera solo cada mes</h3>
+          <p>A principio de mes, el informe del mes anterior de cada marca se arma solo. Si necesitás otro período, lo pedís cuando quieras.</p>
+        </div>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un informe mensual en PDF, con logo y color de agencia -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: informe en PDF con logo y color de agencia</span>
+      <div class="funcion-feature funcion-feature-card">
+        <div class="funcion-feature-text">
+          <span class="funcion-feature-tag">Marca propia</span>
+          <h3>El PDF, con tu logo y tu color</h3>
+          <p>Si tenés marca propia, el PDF sale con el logo y el color de tu agencia, no de ContentOS.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
+
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Pedí el informe que necesitás para la marca.</span></li>
-      <li><span>Descargalo en PDF, con el logo y el color de tu agencia si tenés marca propia.</span></li>
+      <li><span>Elegís la marca y, si querés, la asociás a una de sus estrategias.</span></li>
+      <li><span>Elegís el mes y tocás «Generar informe» (o usás el que se generó solo a principio de mes).</span></li>
+      <li><span>Lo revisás y lo descargás en PDF, con el logo y el color de tu agencia si tenés marca propia.</span></li>
     </ol>
   </div>
 </section>

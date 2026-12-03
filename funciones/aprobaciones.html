@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -147,38 +147,44 @@
       <p class="funcion-sub">Tu cliente aprueba o pide cambios desde un link, sin cuenta y sin WhatsApp. Todo queda registrado.</p>
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Aprobaciones%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
-    <div class="funcion-hero-media hero-rich" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Aprobaciones · Nuba</span>
+    <div class="funcion-hero-media" aria-hidden="true">
+      <!-- réplica simplificada del Centro de Aprobaciones de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Gestión y control</span>
+          <span class="app-mock-sub">Producción</span>
+          <span class="app-mock-sub app-mock-active">Aprobaciones</span>
+          <span class="app-mock-sub">Reuniones</span>
         </div>
-        <div class="feat-kanban">
-          <div class="feat-kanban-col" style="--c:var(--orange)">
-            <div class="feat-kanban-head"><span>En revisión</span><b>2</b></div>
-            <div class="feat-kanban-ghost">
-              <span class="feat-kanban-ghost-thumb" style="--tc:var(--pink)"></span>
-              <span class="feat-kanban-ghost-lines"><i></i><i class="short"></i></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
+          </div>
+          <div class="app-mock-body">
+            <div class="app-mock-banner">Aprobá, rechazá o dejá en revisión las publicaciones antes de que salgan. Cada decisión queda registrada.</div>
+            <div class="app-mock-head">
+              <div><b>Centro de Aprobaciones</b><small>Vista por columnas del flujo editorial de todas las marcas.</small></div>
             </div>
-          </div>
-          <div class="feat-kanban-col" style="--c:var(--violet)">
-            <div class="feat-kanban-head"><span>Aprobadas</span><b>1</b></div>
-            <div class="feat-kanban-ghost">
-              <span class="feat-kanban-ghost-thumb" style="--tc:var(--cream)"></span>
-              <span class="feat-kanban-ghost-lines"><i></i><i class="short"></i></span>
+            <div class="app-mock-apr reveal-stagger in">
+              <div class="acol a-rev"><span class="ahead">En revisión <i>2</i></span>
+                <div class="acard"><b>Reel de lanzamiento</b><small>Nodo Tech · INSTAGRAM</small><span class="abtn">Revisar</span></div>
+                <div class="acard"><b>Carrusel de novedades</b><small>Bruma velas · INSTAGRAM</small><span class="abtn">Revisar</span></div>
+              </div>
+              <div class="acol a-ok"><span class="ahead">Aprobadas <i>1</i></span>
+                <div class="acard"><b>Promo de fin de año</b><small>Ferretería Norte · FACEBOOK</small><span class="abtn abtn-ghost">Ver</span></div>
+              </div>
+              <div class="acol a-no"><span class="ahead">Rechazadas <i>1</i></span>
+                <div class="acard"><b>Historia de bienvenida</b><small>Estudio Lumen · INSTAGRAM</small><span class="abtn abtn-ghost">Enviar a revisión</span></div>
+              </div>
             </div>
-          </div>
-          <div class="feat-kanban-col" style="--c:var(--pink)">
-            <div class="feat-kanban-head"><span>Rechazadas</span><b>0</b></div>
-            <span class="feat-kanban-empty">Sin publicaciones</span>
-          </div>
-          <div class="feat-kanban-card">
-            <span class="feat-kanban-badge badge-review">En revisión</span>
-            <span class="feat-kanban-badge badge-approved">Aprobado</span>
-            <b>Reel — lanzamiento de línea</b>
-            <p>Programado para el jue. 14, 18:00</p>
           </div>
         </div>
       </div>
@@ -197,63 +203,67 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia, la marca, las personas y la pieza reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Centro de Aprobaciones</span>
+        <h3>Todo el equipo, un solo lugar</h3>
+        <p>En revisión, aprobadas o rechazadas: el equipo ve el estado de cada publicación de todas las marcas, con buscador por título, marca o canal. Las rechazadas se vuelven a enviar a revisión con un clic.</p>
+      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/aprobaciones/centro.jpg" aria-label="Ampliar captura del Centro de Aprobaciones">
+        <img src="../imagenes/aprobaciones/centro.jpg" alt="Centro de Aprobaciones con las columnas En revisión, Aprobadas y Rechazadas" loading="lazy" width="1385" height="649">
+      </button>
+    </div>
+
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Revisar una publicación</h3>
+        <p>Abrís la pieza, la aprobás o la rechazás, y cada decisión queda en el historial con quién la tomó.</p>
+      </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0"><b>1</b>Aprobar o rechazar</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1"><b>2</b>Historial y comentarios</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/aprobaciones/revisar.jpg" aria-label="Ampliar paso 1">
+            <img src="../imagenes/aprobaciones/revisar.jpg" alt="Publicación en revisión con la pieza, las indicaciones y los botones Aprobar y Rechazar" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>La pieza con sus indicaciones, y los botones para aprobarla o rechazarla.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/aprobaciones/historial.jpg" aria-label="Ampliar paso 2">
+            <img src="../imagenes/aprobaciones/historial.jpg" alt="Historial de decisiones con fecha y persona, y sección de comentarios" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Cada decisión queda registrada con fecha y persona, y el equipo deja comentarios sobre la pieza.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="funcion-pair">
+    <div class="funcion-feature funcion-feature-card">
+      <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Portal del cliente</span>
         <h3>Tu cliente aprueba sin crear cuenta</h3>
-        <p>Le llega un link, lo abre desde el celular y mira la pieza completa, carrusel incluido — no necesita descargar nada ni registrarse.</p>
-      </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del portal de aprobación visto desde el celular del cliente, mostrando una publicación completa -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--cream)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: portal de aprobación, visto desde el celular del cliente</span>
-        </div>
+        <p>Le llega un link, lo abre desde el celular y mira la pieza completa, carrusel incluido: no necesita descargar nada ni registrarse. La aprueba o pide cambios con su nombre, y vos ves cuándo abrió el link y podés generar uno nuevo o desactivarlo.</p>
       </div>
     </div>
 
-    <div class="funcion-feature funcion-feature-reverse">
+    <div class="funcion-feature funcion-feature-card">
       <div class="funcion-feature-text">
-        <h3>Aprueba o pide cambios, con su nombre</h3>
-        <p>Queda registrado quién aprobó o qué cambios pidió, y vos ves cuándo abrió el link.</p>
-      </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del momento de aprobar o pedir cambios, con el nombre del cliente visible -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: aprobar o pedir cambios, con el nombre de quien lo hizo</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="funcion-feature">
-      <div class="funcion-feature-text">
-        <h3>Centro de Aprobaciones: todo el equipo, un solo lugar</h3>
-        <p>En revisión, aprobada o rechazada — el equipo ve el estado de cada publicación, con todos los cambios pedidos registrados.</p>
-      </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del Centro de Aprobaciones con publicaciones en distintos estados -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: Centro de Aprobaciones, con publicaciones en distintos estados</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
-        <h3>Con marca propia, tu logo y tu color</h3>
+        <span class="funcion-feature-tag">Marca propia</span>
+        <h3>Con tu logo y tu color</h3>
         <p>Si tenés marca propia, el portal que ve el cliente y los PDF salen con el logo y el color de tu agencia, no de ContentOS.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del portal o un PDF con marca propia (logo/color de la agencia) -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: portal o PDF con marca propia (logo y color de la agencia)</span>
-        </div>
-      </div>
+    </div>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">

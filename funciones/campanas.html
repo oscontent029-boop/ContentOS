@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,36 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Campa%C3%B1as%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Campañas · Nuba</span>
+      <!-- réplica simplificada de la pantalla de Campañas de la app -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav app-mock-open">Estrategia</span>
+          <span class="app-mock-sub">Estrategia de marca</span>
+          <span class="app-mock-sub">Calendario</span>
+          <span class="app-mock-sub app-mock-active">Campañas</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav">Métricas y reportes</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--orange-light)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Campañas</b><small>Generá campañas de marketing completas con IA y consultá tu historial.</small></div>
+            </div>
+            <div class="app-mock-camp reveal-stagger in">
+              <div class="cc"><i class="c1"></i><b>Nueva campaña</b><small>Un plan de campaña completo con IA.</small><span>✦ Generar</span></div>
+              <div class="cc"><i class="c2"></i><b>Analizar campañas pagas</b><small>La pauta en vivo desde Meta, o subiendo el reporte.</small><span>✦ Subir reporte</span></div>
+              <div class="cc"><i class="c3"></i><b>Analizar orgánico</b><small>Lo publicado en un período: qué funcionó y qué cambiar.</small><span>✦ Analizar</span></div>
+              <div class="cc"><i class="c4"></i><b>Biblioteca</b><small>Todas las campañas generadas.</small><span>Ver historial</span></div>
+            </div>
           </div>
         </div>
       </div>
@@ -175,7 +188,7 @@
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Qué hace</h2>
-    <p>Ayuda con campañas de tres maneras: ideas nuevas, análisis de una campaña paga y análisis de una campaña orgánica.</p>
+    <p>Ayuda con campañas de tres maneras: arma una campaña nueva con IA, analiza la pauta paga y analiza lo publicado de forma orgánica.</p>
   </div>
 </section>
 
@@ -183,57 +196,65 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Ideas para una campaña nueva</h3>
-        <p>Generá con IA ideas para una campaña nueva, antes de armar nada.</p>
+        <span class="funcion-feature-tag">Campañas</span>
+        <h3>Tres formas de trabajar una campaña</h3>
+        <p>Desde una sola pantalla generás una campaña nueva con IA, analizás la pauta paga o lo publicado de forma orgánica, y consultás en la biblioteca todas las campañas que ya generaste.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la generación de ideas para una campaña nueva -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: ideas generadas para una campaña nueva</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/campanas/inicio.jpg" aria-label="Ampliar captura de la pantalla de Campañas">
+        <img src="../imagenes/campanas/inicio.jpg" alt="Pantalla de Campañas con Nueva campaña, Analizar campañas pagas, Analizar orgánico y Biblioteca" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
-        <h3>Análisis de campaña paga</h3>
-        <p>Subís el reporte que sacás del Administrador de anuncios de Meta, y la IA te devuelve un informe y recomendaciones.</p>
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Planificar, medir la pauta y medir lo orgánico</h3>
+        <p>Cada opción es un formulario corto. La IA hace el resto.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un informe de análisis de campaña paga, a partir del reporte subido -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: informe de análisis de campaña paga</span>
-        </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0">Campaña nueva</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1">Campaña paga</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="2">Campaña orgánica</button>
       </div>
-    </div>
-
-    <div class="funcion-feature">
-      <div class="funcion-feature-text">
-        <h3>Análisis de campaña orgánica</h3>
-        <p>Elegís un período y la IA analiza cómo le fue a esa campaña, con un informe propio.</p>
-      </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un informe de análisis de campaña orgánica -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: informe de análisis de campaña orgánica</span>
-        </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/campanas/nueva.jpg" aria-label="Ampliar el formulario de campaña nueva">
+            <img src="../imagenes/campanas/nueva.jpg" alt="Formulario de campaña nueva: marca y estrategia, nombre, objetivo, duración, presupuesto y canales" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Elegís la marca (y si querés, una de sus estrategias), cargás nombre, objetivo, duración, presupuesto y canales, y la IA arma la campaña: cronograma, copys y creatividades.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/campanas/pagas.jpg" aria-label="Ampliar el análisis de campañas pagas">
+            <img src="../imagenes/campanas/pagas.jpg" alt="Analizar campañas pagas: conectar la cuenta publicitaria de Meta o subir el reporte" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Conectás la cuenta publicitaria de Meta (solo lectura) o subís el reporte del Administrador de anuncios, y la IA te dice si la pauta está funcionando y dónde poner la plata.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/campanas/organico.jpg" aria-label="Ampliar el análisis orgánico">
+            <img src="../imagenes/campanas/organico.jpg" alt="Analizar campaña orgánica: marca, período, canales y métricas a priorizar, y objetivo" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Elegís la marca y el período, qué canales y métricas priorizar y contra qué objetivo medir: la IA te dice qué funcionó y qué cambiar.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
+
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Ideas: generá con IA ideas para una campaña nueva.</span></li>
-      <li><span>Campaña paga: subí el reporte que sacás del Administrador de anuncios de Meta; la IA te devuelve un informe y recomendaciones.</span></li>
-      <li><span>Campaña orgánica: elegí un período y la IA analiza cómo le fue y te devuelve un informe.</span></li>
+      <li><span>Campaña nueva: elegís la marca, cargás nombre, objetivo, duración, presupuesto y canales, y la IA arma el plan completo.</span></li>
+      <li><span>Campaña paga: conectás la cuenta publicitaria de Meta o subís el reporte del Administrador de anuncios; la IA te devuelve el análisis y recomendaciones.</span></li>
+      <li><span>Campaña orgánica: elegís un período y la IA analiza cómo le fue a lo publicado.</span></li>
+      <li><span>Todo queda guardado en la biblioteca de campañas.</span></li>
     </ol>
   </div>
 </section>
@@ -248,7 +269,7 @@
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Qué no hace</h2>
-    <p>No hay conexión directa con Meta Ads ni con Google Ads: el análisis de campañas pagas es por reporte subido.</p>
+    <p>No crea ni modifica anuncios: con Meta solo lee la cuenta publicitaria. Por ahora no se conecta con Google Ads.</p>
   </div>
 </section>
 

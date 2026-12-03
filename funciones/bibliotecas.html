@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -144,27 +144,42 @@
     <div class="funcion-hero-text">
       <span class="eyebrow">Módulo 04</span>
       <h1>Bibliotecas</h1>
-      <p class="funcion-sub">Banco de Ideas y Biblioteca de Copys: todo reutilizable y filtrable por marca.</p>
+      <p class="funcion-sub">Todo lo que genera la IA queda guardado por marca: ideas, copys, carruseles y estrategias, listos para reutilizar.</p>
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Bibliotecas%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Bibliotecas · Nuba</span>
+      <!-- réplica simplificada de la pantalla "Biblioteca" de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Recursos e ideas</span>
+          <span class="app-mock-sub app-mock-active">Biblioteca</span>
+          <span class="app-mock-nav">Gestión y control</span>
+          <span class="app-mock-nav">Métricas y reportes</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--cream)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Bruma velas artesanales</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-banner">Todo lo que generás con IA queda guardado acá, para volver a usarlo cuando quieras.</div>
+            <div class="app-mock-head">
+              <div><b>Biblioteca</b><small>Todo lo generado con IA, listo para reutilizar.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn app-mock-ghost">✦ Generar</span></div>
+            </div>
+            <div class="app-mock-filters"><span class="app-mock-select">Tipo: Todos</span><span class="app-mock-select">Más recientes</span><span class="app-mock-select">Valoración</span></div>
+            <div class="app-mock-strat reveal-stagger in">
+              <div class="app-mock-scard"><i class="tono">Copy</i><span class="stars">★★★★★</span><p>🎄 ¡La navidad se acerca y nosotros ya estamos listos! Desde Bruma te traemos la magia…</p><span class="ver">Ver más</span></div>
+              <div class="app-mock-scard"><i class="tono tono-c">Carrusel</i><span class="stars">★★★★☆</span><p><b>Aromaterapia: el poder de los aromas</b>5 slides</p><span class="ver">Ver más</span></div>
+              <div class="app-mock-scard"><i class="tono tono-i">Ideas</i><span class="stars">★★★☆☆</span><p>Rituales de otoño: 3 formas de usar tus velas para relajarte en casa…</p><span class="ver">Ver más</span></div>
+            </div>
           </div>
         </div>
       </div>
@@ -183,43 +198,64 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Biblioteca</span>
         <h3>Todo lo que generó la IA, en un solo lugar</h3>
-        <p>El Banco de Ideas junta las generaciones estratégicas (oportunidades, FODA, buyer persona, pilares, estrategia mensual) y la Biblioteca de Copys guarda ideas, copys, hooks y carruseles. Filtrá por marca y por tipo.</p>
+        <p>Cada generación del Centro de IA queda guardada por marca: ideas, copys, carruseles, copy de slides, hooks, estrategia mensual, FODA, buyer persona, pilares y oportunidades. Filtrás por tipo, ordenás por las más recientes o las mejor valoradas, y desde cada tarjeta la puntuás de 1 a 5 o la compartís por WhatsApp.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la biblioteca con los filtros por tipo aplicados -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--cream)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: biblioteca con filtros por tipo aplicados</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/bibliotecas/lista.jpg" aria-label="Ampliar captura de la biblioteca">
+        <img src="../imagenes/bibliotecas/lista.jpg" alt="Biblioteca filtrada por copys, con la valoración en estrellas y las opciones para compartir en cada tarjeta" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
-        <h3>Puntuá y compartí</h3>
-        <p>Puntuá cada generación de 1 a 5, y compartila por WhatsApp directo desde la biblioteca.</p>
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Abrí cualquier generación</h3>
+        <p>Con «Ver más» ves el pedido que se le hizo a la IA y el resultado completo, listo para copiar y usar.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de una generación puntuada, con la opción de compartir por WhatsApp -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: puntuación y opción de compartir por WhatsApp</span>
-        </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0">Un copy</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1">Copy por partes</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="2">Un carrusel</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/bibliotecas/detalle.jpg" aria-label="Ampliar el copy completo">
+            <img src="../imagenes/bibliotecas/detalle.jpg" alt="Detalle de un copy guardado: el brief que se le dio a la IA, el texto, los hashtags y el llamado a la acción" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Arriba, el brief que se le pasó a la IA; abajo, el copy con hashtags y llamado a la acción.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/bibliotecas/detalle-2.jpg" aria-label="Ampliar el copy por partes">
+            <img src="../imagenes/bibliotecas/detalle-2.jpg" alt="El mismo copy separado en llamado a la acción, texto y hashtags" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>El mismo copy separado en llamado a la acción, texto y hashtags, para copiar cada parte por separado.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/bibliotecas/carrusel.jpg" aria-label="Ampliar el carrusel">
+            <img src="../imagenes/bibliotecas/carrusel.jpg" alt="Carrusel guardado en la biblioteca, con el título y el texto de cada slide" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Un carrusel con el título y el texto de cada slide, listo para pasar a diseño.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
+
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Filtrá por tipo: ideas de contenido, copys, estrategias, análisis, etc.</span></li>
-      <li><span>Puntuá cada generación de 1 a 5.</span></li>
-      <li><span>Compartila por WhatsApp.</span></li>
+      <li><span>Elegís la marca y filtrás por tipo: ideas, copys, carruseles, hooks, estrategias, etc.</span></li>
+      <li><span>Abrís la generación con «Ver más» y copiás lo que necesitás.</span></li>
+      <li><span>La puntuás de 1 a 5 para encontrar después las mejores, o la compartís por WhatsApp.</span></li>
     </ol>
   </div>
 </section>

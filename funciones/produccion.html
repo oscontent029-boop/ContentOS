@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,47 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Producci%C3%B3n%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Producción · Nuba</span>
+      <!-- réplica simplificada del tablero de Producción de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Gestión y control</span>
+          <span class="app-mock-sub app-mock-active">Producción</span>
+          <span class="app-mock-sub">Aprobaciones</span>
+          <span class="app-mock-sub">Reuniones</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--pink)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Producción</b><small>Las tareas del equipo sobre cada publicación.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn">Nueva tarea</span></div>
+            </div>
+            <div class="app-mock-kanban reveal-stagger in">
+              <div class="kcol"><span class="khead k-pen">Pendiente <i>2</i></span>
+                <div class="kcard"><b>Diseñar carrusel de lanzamiento</b><em>Diseño</em><small>Cami Ruiz · 12/12</small></div>
+                <div class="kcard"><b>Copy del reel de fin de año</b><em>Redacción</em><small>Sin asignar</small></div>
+              </div>
+              <div class="kcol"><span class="khead k-cur">En curso <i>1</i></span>
+                <div class="kcard"><b>Editar video tutorial</b><em>Edición</em><small>Cami Ruiz · 10/12</small></div>
+              </div>
+              <div class="kcol"><span class="khead k-rev">En revisión <i>1</i></span>
+                <div class="kcard"><b>Historias de la promo</b><em>Revisión del cliente</em><small>Cami Ruiz</small></div>
+              </div>
+              <div class="kcol"><span class="khead k-rec">Rechazada <i>0</i></span><div class="kempty">Sin tareas</div></div>
+              <div class="kcol"><span class="khead k-ok">Hecha <i>1</i></span>
+                <div class="kcard"><b>Portada del perfil</b><em>Diseño</em><small>Cami Ruiz · 2/12</small></div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -175,7 +199,7 @@
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Qué hace</h2>
-    <p>Tablero de tareas del equipo por publicación, tipo Trello.</p>
+    <p>Tablero de tareas del equipo por marca y publicación, tipo Trello: diseñar, redactar, editar, revisar.</p>
   </div>
 </section>
 
@@ -183,49 +207,46 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia, la marca y las personas reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Creá las tareas de cada publicación</h3>
-        <p>Diseño, redacción, edición, revisión interna o del cliente, u otro tipo que nombres vos. Asignalas al equipo, con responsable y fecha.</p>
+        <span class="funcion-feature-tag">Tablero</span>
+        <h3>Cinco columnas: de Pendiente a Hecha</h3>
+        <p>Pendiente, En curso, En revisión, Rechazada y Hecha. Arrastrás las tarjetas entre columnas o les cambiás el estado desde la misma tarjeta. Cada una muestra el tipo de tarea, el responsable y la fecha límite, y las que tienen fecha también aparecen en el Calendario.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la creación de una tarea, con responsable y fecha asignados -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: creación de una tarea, con responsable y fecha</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/produccion/tablero.jpg" aria-label="Ampliar captura del tablero de Producción">
+        <img src="../imagenes/produccion/tablero.jpg" alt="Tablero de Producción con las columnas Pendiente, En curso, En revisión, Rechazada y Hecha" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
-        <h3>Cinco columnas: de Pendiente a Hecha</h3>
-        <p>Pendiente, En curso, En revisión, Rechazada y Hecha. Movés las tareas entre columnas a medida que avanzan.</p>
+        <span class="funcion-feature-tag">Nueva tarea</span>
+        <h3>Creá las tareas de cada marca</h3>
+        <p>Título, tipo (redacción, diseño, edición, programación, revisión del cliente, revisión interna u otro), responsable, fecha límite y una descripción opcional. La tarea queda imputada a la marca en la que estás trabajando.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del tablero completo con las 5 columnas -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: tablero completo con las 5 columnas</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/produccion/nueva-tarea.jpg" aria-label="Ampliar captura del formulario de nueva tarea">
+        <img src="../imagenes/produccion/nueva-tarea.jpg" alt="Formulario de nueva tarea: título, tipo, responsable, fecha límite y descripción" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature">
       <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Detalle</span>
         <h3>Checklist y comentarios</h3>
-        <p>Cada tarea lleva su propio checklist y los comentarios del equipo, todo en el mismo lugar.</p>
+        <p>Al abrir una tarea ves su descripción, tipo, estado, responsable y fecha. Abajo, el checklist para ir tildando los pasos y los comentarios del equipo, todo en el mismo lugar.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de una tarea abierta, con checklist y comentarios -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: tarea con checklist y comentarios</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/produccion/tarea.jpg" aria-label="Ampliar captura del detalle de una tarea">
+        <img src="../imagenes/produccion/tarea.jpg" alt="Detalle de una tarea con su checklist y la sección de comentarios" loading="lazy" width="1385" height="649">
+      </button>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">
@@ -233,7 +254,7 @@
     <ol class="funcion-steps">
       <li><span>Creá las tareas de cada publicación (diseño, redacción, edición, revisión interna o del cliente, u otro tipo que nombres vos).</span></li>
       <li><span>Asignalas al equipo, con responsable y fecha.</span></li>
-      <li><span>Movelas entre las 5 columnas: Pendiente, En curso, En revisión, Rechazada y Hecha.</span></li>
+      <li><span>Arrastralas entre las 5 columnas (Pendiente, En curso, En revisión, Rechazada y Hecha) o cambiales el estado desde la tarjeta.</span></li>
       <li><span>Sumá checklist y comentarios del equipo.</span></li>
     </ol>
   </div>

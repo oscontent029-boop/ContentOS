@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,38 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Reuniones%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Reuniones · Nuba</span>
+      <!-- réplica simplificada de la pantalla de Reuniones de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Gestión y control</span>
+          <span class="app-mock-sub">Producción</span>
+          <span class="app-mock-sub">Aprobaciones</span>
+          <span class="app-mock-sub app-mock-active">Reuniones</span>
+          <span class="app-mock-sub">Notificaciones</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--cream)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Todas las marcas</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Reuniones</b><small>Agenda del equipo con tus marcas.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn">+ Nueva reunión</span></div>
+            </div>
+            <div class="app-mock-meet reveal-stagger in">
+              <div class="mt"><b>Repaso mensual</b><small>Lun 7 dic, 10:00 · 60 min · Nodo Tech · <em>Videollamada</em> <u>Unirse</u></small><i>Cada mes</i></div>
+              <div class="mt"><b>Sesión de fotos de producto</b><small>Mié 9 dic, 15:30 · 120 min · Bruma velas · Presencial</small></div>
+              <div class="mt"><b>Presentación de la campaña</b><small>Jue 10 dic, 18:00 · 45 min · Ferretería Norte · <em>Videollamada</em> <u>Unirse</u></small></div>
+              <div class="mt"><b>Seguimiento semanal</b><small>Vie 11 dic, 09:00 · 30 min · Estudio Lumen · <em>Videollamada</em> <u>Unirse</u></small><i>Cada semana</i></div>
+            </div>
           </div>
         </div>
       </div>
@@ -183,49 +198,52 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y las marcas reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Reuniones recurrentes</h3>
-        <p>Pueden repetirse cada semana, cada dos semanas o cada mes, con o sin fecha de fin. Editá o cancelá solo una fecha o toda la serie.</p>
+        <span class="funcion-feature-tag">Agenda</span>
+        <h3>Todas las reuniones con tus marcas</h3>
+        <p>La agenda del equipo con fecha, duración, marca y modalidad de cada reunión, y el botón «Unirse» en las videollamadas. Filtrás por marca, buscás por título y, si querés, sumás las pasadas. Todas aparecen también en el Calendario.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la creación de una reunión recurrente -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--cream)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: creación de una reunión recurrente</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/reuniones/lista.jpg" aria-label="Ampliar captura de la agenda de reuniones">
+        <img src="../imagenes/reuniones/lista.jpg" alt="Lista de reuniones con fecha, duración, marca, modalidad y botón para unirse a la videollamada" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
-        <h3>Mezcladas con tu Google Calendar</h3>
-        <p>Si conectás el calendario de Google de la marca (solo lectura), sus eventos aparecen mezclados por fecha, con botón para unirte a la Meet.</p>
+        <span class="funcion-feature-tag">Nueva reunión</span>
+        <h3>Presencial o virtual, y también recurrente</h3>
+        <p>Marca, título, fecha y hora, duración y modalidad. Si es videollamada, pegás el link de la Meet. Y puede repetirse cada semana, cada dos semanas o cada mes (el mismo día de la semana o la misma fecha).</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del calendario con reuniones de ContentOS y eventos de Google Calendar mezclados -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: reuniones y eventos de Google Calendar mezclados</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/reuniones/nueva.jpg" aria-label="Ampliar captura del formulario de nueva reunión">
+        <img src="../imagenes/reuniones/nueva.jpg" alt="Formulario de nueva reunión: marca, título, fecha y hora, duración, modalidad, link de la videollamada y repetición" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
-    <div class="funcion-feature">
-      <div class="funcion-feature-text">
-        <h3>Recordatorios</h3>
-        <p>Los recordatorios te avisan «mañana tenés reunión», para que no se te pase.</p>
+    <div class="funcion-pair">
+      <div class="funcion-feature funcion-feature-card">
+        <div class="funcion-feature-text">
+          <span class="funcion-feature-tag">Google Calendar</span>
+          <h3>Mezcladas con tu Google Calendar</h3>
+          <p>Si conectás el calendario de Google de la marca (solo lectura), sus eventos aparecen mezclados por fecha, con botón para unirte a la Meet.</p>
+        </div>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un recordatorio de reunión -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: recordatorio de reunión</span>
+      <div class="funcion-feature funcion-feature-card">
+        <div class="funcion-feature-text">
+          <span class="funcion-feature-tag">Recordatorios</span>
+          <h3>Mañana tenés reunión</h3>
+          <p>Un aviso automático le recuerda al equipo las reuniones agendadas para el día siguiente, para que no se pase ninguna.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">

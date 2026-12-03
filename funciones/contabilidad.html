@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,44 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Contabilidad%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Contabilidad · Nuba</span>
+      <!-- réplica simplificada de la pantalla de Contabilidad de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Gestión y control</span>
+          <span class="app-mock-nav">Métricas y reportes</span>
+          <span class="app-mock-nav app-mock-open">Finanzas</span>
+          <span class="app-mock-sub app-mock-active">Contabilidad</span>
+          <span class="app-mock-sub">Presupuestos y contratos</span>
+          <span class="app-mock-nav">Agencia</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--pink)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Todas las marcas</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Contabilidad</b><small>Cobros, pagos y saldos de tus marcas.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn">+ Nuevo cobro</span></div>
+            </div>
+            <div class="app-mock-cobros reveal-stagger in">
+              <div class="ch"><span>Marca</span><span>Concepto</span><span>Monto</span><span>Vence</span><span>Estado</span></div>
+              <div class="cr"><span>Nodo Tech</span><span>Abono mensual</span><b>$ 480.000</b><span>10/12</span><i class="pen">Pendiente</i></div>
+              <div class="cr"><span>Bruma velas</span><span>Abono mensual</span><b>$ 320.000</b><span>05/12</span><i class="ok">Pagado</i></div>
+              <div class="cr"><span>Ferretería Norte</span><span>Sesión de fotos</span><b>$ 150.000</b><span>28/11</span><i class="ven">Vencido</i></div>
+              <div class="cr"><span>Estudio Lumen</span><span>Diseño de campaña</span><b>$ 95.000</b><span>15/12</span><i class="pen">Pendiente</i></div>
+            </div>
+            <div class="app-mock-rent">
+              <b>Rentabilidad por marca · diciembre</b>
+              <span><em>Bruma velas</em><i style="--w:78%"></i><strong>62%</strong></span>
+              <span><em>Nodo Tech</em><i style="--w:58%"></i><strong>41%</strong></span>
+              <span><em>Ferretería Norte</em><i style="--w:24%"></i><strong>12%</strong></span>
+            </div>
           </div>
         </div>
       </div>
@@ -183,57 +204,69 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y las marcas reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Cobros, vencimientos y egresos</h3>
-        <p>Cargá cobros, vencimientos y egresos en un solo lugar.</p>
+        <span class="funcion-feature-tag">Cobros</span>
+        <h3>Lo que le cobrás a cada cliente</h3>
+        <p>Abonos y cobros extra de cada marca con su concepto, monto, vencimiento y estado (pendiente, pagado o anulado). Filtrás por marca y por estado, y los cobros por vencer o vencidos te llegan como aviso.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la carga de cobros, vencimientos o egresos -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: carga de cobros, vencimientos o egresos</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/contabilidad/cobros.jpg" aria-label="Ampliar captura de los cobros">
+        <img src="../imagenes/contabilidad/cobros.jpg" alt="Contabilidad: lista de cobros por marca con concepto, monto, vencimiento y estado" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
-        <h3>Rentabilidad por cliente</h3>
-        <p>Mirá qué cliente parece bueno pero en realidad no te conviene.</p>
+        <span class="funcion-feature-tag">Egresos y rentabilidad</span>
+        <h3>En qué se te va la plata, y qué cliente te conviene</h3>
+        <p>Cargás los egresos del mes en una sola línea, por categoría (herramienta, publicidad, servicio, personal, inversión u otro), de la agencia o de una marca, y marcás los recurrentes. Con los honorarios, los egresos y las horas cargadas, la rentabilidad por marca te muestra qué cliente realmente te conviene, frente a tu valor hora objetivo.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura del ranking o vista de rentabilidad por cliente -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: rentabilidad por cliente</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/contabilidad/egresos.jpg" aria-label="Ampliar captura de egresos y rentabilidad">
+        <img src="../imagenes/contabilidad/egresos.jpg" alt="Egresos del mes con fecha, concepto, categoría, marca, monto y recurrente, y la rentabilidad por marca" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
-    <div class="funcion-feature">
-      <div class="funcion-feature-text">
-        <h3>Presupuestos y contratos</h3>
-        <p>Creá presupuestos y contratos y mandá un link: el cliente acepta, rechaza o confirma sin crear cuenta.</p>
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Cobros, presupuestos y contratos</h3>
+        <p>Los presupuestos y contratos se mandan por link: el cliente acepta o firma sin necesitar cuenta.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de un presupuesto o contrato, y de la pantalla donde el cliente lo acepta -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: presupuesto o contrato aceptado por el cliente</span>
-        </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0">Nuevo cobro</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1">Nuevo presupuesto</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/contabilidad/nuevo-cobro.jpg" aria-label="Ampliar el formulario de nuevo cobro">
+            <img src="../imagenes/contabilidad/nuevo-cobro.jpg" alt="Formulario de nuevo cobro extra: marca, concepto, monto y vencimiento" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Un cobro extra en una línea: marca, concepto, monto y vencimiento.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/contabilidad/presupuesto.jpg" aria-label="Ampliar el formulario de nuevo presupuesto">
+            <img src="../imagenes/contabilidad/presupuesto.jpg" alt="Formulario de nuevo presupuesto: marca, título, monto, validez y qué incluye" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>El presupuesto con su título, monto, validez y qué incluye, listo para mandar por link.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
+
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Cargá cobros, vencimientos y egresos.</span></li>
-      <li><span>Mirá la rentabilidad por cliente.</span></li>
-      <li><span>Creá presupuestos y contratos y mandá un link: el cliente acepta, rechaza o confirma sin cuenta.</span></li>
+      <li><span>Cargás los cobros de cada marca, con su vencimiento, y los marcás como pagados.</span></li>
+      <li><span>Cargás los egresos del mes, de la agencia o de una marca, y marcás los recurrentes.</span></li>
+      <li><span>Mirás la rentabilidad por marca frente a tu valor hora objetivo.</span></li>
+      <li><span>Creás presupuestos y contratos y mandás un link: el cliente acepta o firma sin cuenta.</span></li>
     </ol>
   </div>
 </section>

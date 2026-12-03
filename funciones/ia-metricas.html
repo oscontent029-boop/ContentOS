@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,40 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20IA%20de%20M%C3%A9tricas%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">IA de Métricas · Nuba</span>
+      <!-- réplica simplificada de un análisis de IA de Métricas de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Métricas y reportes</span>
+          <span class="app-mock-sub">Métricas</span>
+          <span class="app-mock-sub app-mock-active">IA de Métricas</span>
+          <span class="app-mock-sub">Informes</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--pink)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Bruma velas artesanales</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>IA de Métricas</b><small>Análisis inteligente del rendimiento de una marca en el período indicado.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn">✦ Analizar con IA</span></div>
+            </div>
+            <div class="app-mock-analisis">
+              <p class="resumen"><b>Análisis IA</b>Bruma tuvo un buen mes en Instagram: los reels de rituales de noche duplicaron el alcance y el engagement quedó por encima del promedio del rubro. Los clics al link de la tienda siguen bajos.</p>
+              <div class="app-mock-quad reveal-stagger in">
+                <div class="q q-ok"><b>Fortalezas</b><span>✓ Engagement del 5,2%, arriba del rubro</span><span>✓ Reels con 2x de alcance</span></div>
+                <div class="q q-op"><b>Oportunidades</b><span>→ Sumar CTA a la tienda en cada pieza</span><span>→ Más carruseles de regalos</span></div>
+                <div class="q q-rec"><b>Recomendaciones</b><span>★ Publicar reels los jueves 19hs</span><span>★ Responder comentarios en 2 horas</span></div>
+                <div class="q q-al"><b>Alertas</b><span>! Pocos clics en el link de la bio</span><span>! Bajan los guardados</span></div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -183,42 +200,68 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
+    <div class="shot-steps shot-steps-first">
+      <div class="shot-steps-head">
+        <h3>Pedir un análisis, paso a paso</h3>
+        <p>Elegís la marca, si querés la asociás a su estrategia y le das el período. El análisis queda guardado en el historial.</p>
+      </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0"><b>1</b>Marca y estrategia</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1"><b>2</b>Período y análisis</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/ia-metricas/paso-estrategia.jpg" aria-label="Ampliar paso 1">
+            <img src="../imagenes/ia-metricas/paso-estrategia.jpg" alt="Elegir la marca y, opcionalmente, asociar el análisis a una estrategia" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Elegís la marca y, si querés, asociás el análisis a una de sus estrategias para que lo lea con ese objetivo.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/ia-metricas/paso-analizar.jpg" aria-label="Ampliar paso 2">
+            <img src="../imagenes/ia-metricas/paso-analizar.jpg" alt="Elegir el período opcional y pedir el análisis con IA, o ver el historial" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Definís el período (opcional) y tocás «Analizar con IA». Con «Ver historial» volvés a los análisis anteriores.</figcaption>
+        </figure>
+      </div>
+    </div>
+
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Elegí la marca y el período</h3>
-        <p>Seleccioná sobre qué marca y qué rango de fechas querés la interpretación.</p>
+        <span class="funcion-feature-tag">Análisis</span>
+        <h3>La IA interpreta los números</h3>
+        <p>Un resumen en lenguaje claro de cómo le fue a la cuenta en el período, y después qué está funcionando (fortalezas) y dónde hay margen para crecer (oportunidades), cada punto apoyado en los números reales.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la selección de marca y período -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: selección de marca y período</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/ia-metricas/analisis.jpg" aria-label="Ampliar captura del análisis de la IA">
+        <img src="../imagenes/ia-metricas/analisis.jpg" alt="Análisis de la IA con el resumen del período, las fortalezas y las oportunidades" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
-        <h3>La IA interpreta y recomienda</h3>
-        <p>Lee las métricas y te devuelve la interpretación y las recomendaciones, en lenguaje claro.</p>
+        <span class="funcion-feature-tag">Qué hacer</span>
+        <h3>Recomendaciones y alertas</h3>
+        <p>Acciones concretas para el próximo período y alertas ordenadas por gravedad (crítica, alta, moderada) cuando algo no está rindiendo, como pocos clics en enlaces o comentarios sin responder.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la interpretación y recomendaciones de la IA -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: interpretación y recomendaciones de la IA</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/ia-metricas/alertas.jpg" aria-label="Ampliar captura de recomendaciones y alertas">
+        <img src="../imagenes/ia-metricas/alertas.jpg" alt="Recomendaciones de la IA y alertas ordenadas por gravedad" loading="lazy" width="1385" height="649">
+      </button>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Elegí la marca y el período.</span></li>
-      <li><span>La IA lee las métricas y te devuelve la interpretación y recomendaciones.</span></li>
+      <li><span>Elegís la marca y, si querés, la asociás a una de sus estrategias.</span></li>
+      <li><span>Definís el período y tocás «Analizar con IA».</span></li>
+      <li><span>La IA te devuelve el resumen, las fortalezas, las oportunidades, las recomendaciones y las alertas. Todo queda en el historial.</span></li>
     </ol>
   </div>
 </section>

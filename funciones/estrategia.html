@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -148,23 +148,37 @@
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Estrategia%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
     <div class="funcion-hero-media" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Estrategia · Nuba</span>
+      <!-- réplica simplificada de la pantalla "Estrategia de marca" de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav app-mock-open">Estrategia</span>
+          <span class="app-mock-sub app-mock-active">Estrategia de marca</span>
+          <span class="app-mock-sub">Calendario</span>
+          <span class="app-mock-sub">Campañas</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav">Métricas y reportes</span>
         </div>
-        <div class="funcion-hero-mock" style="--pcolor:var(--violet-light)">
-          <div class="funcion-hero-mock-top">
-            <span class="funcion-hero-mock-pill"></span>
-            <span class="funcion-hero-mock-pill short"></span>
-            <span class="funcion-hero-mock-btn"></span>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-          <div class="funcion-hero-mock-body">
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
-            <div class="funcion-hero-mock-row"><span class="ico"></span><span class="w50"></span><span class="w18"></span><span class="grow"></span></div>
+          <div class="app-mock-body">
+            <div class="app-mock-banner">Definí la estrategia de cada marca (objetivo, público y pilares) y generá contenido con IA en base a ella.</div>
+            <div class="app-mock-head">
+              <div><b>Estrategia de marca</b><small>Definí el tono, objetivo y pilares de cada marca.</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn">+ Nueva estrategia</span></div>
+            </div>
+            <div class="app-mock-strat reveal-stagger in">
+              <div class="app-mock-scard"><b>Lanzamiento de temporada</b><i class="tono">Profesional</i><small>Nodo Tech</small><p>Dar a conocer el nuevo producto</p><span class="tags"><em>tecnología</em><em>innovación</em><em>IA</em></span><span class="ver">Ver detalle ›</span></div>
+              <div class="app-mock-scard"><b>Comunidad local</b><i class="tono">Cercano</i><small>Bruma velas</small><p>Fidelizar a las clientas de la tienda</p><span class="tags"><em>bienestar</em><em>hogar</em></span><span class="ver">Ver detalle ›</span></div>
+              <div class="app-mock-scard"><b>Posicionamiento</b><i class="tono">Técnico</i><small>Ferretería Norte</small><p>Ser la referencia del barrio en obra</p><span class="tags"><em>tutoriales</em><em>ofertas</em></span><span class="ver">Ver detalle ›</span></div>
+            </div>
           </div>
         </div>
       </div>
@@ -183,41 +197,63 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia y la marca reemplazadas por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Cargá la estrategia a partir de un objetivo</h3>
-        <p>Objetivo, público objetivo, tono de comunicación y pilares de contenido: la base de toda la marca.</p>
+        <span class="funcion-feature-tag">Estrategia</span>
+        <h3>La base de todo lo que genera la IA</h3>
+        <p>Cada estrategia guarda el objetivo, el público objetivo, el tono de comunicación y los pilares de la marca. El Centro de IA la usa como marco al generar ideas, copys y el resto del contenido de esa marca.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la carga de la estrategia de una marca -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: carga de la estrategia de una marca</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/estrategia/detalle.jpg" aria-label="Ampliar captura del detalle de una estrategia">
+        <img src="../imagenes/estrategia/detalle.jpg" alt="Detalle de una estrategia de marca: objetivo, público objetivo, tono de comunicación y pilares" loading="lazy" width="1385" height="593">
+      </button>
     </div>
 
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
-        <h3>La IA la usa como marco</h3>
-        <p>Desde ese momento, el Centro de IA usa esa estrategia al generar ideas, copys u otros contenidos de la marca. Cuanto más completa esté, mejores resultados devuelve.</p>
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Cargar una estrategia, paso a paso</h3>
+        <p>Elegís la marca y completás su estrategia a partir de un objetivo. Cuanto más completa, mejores resultados devuelve la IA.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de una generación del Centro de IA mostrando que usó la estrategia como contexto -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: generación del Centro de IA usando la estrategia como contexto</span>
-        </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0"><b>1</b>Elegí la marca</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1"><b>2</b>Objetivo y público</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="2"><b>3</b>Tono y pilares</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/estrategia/nueva-1.jpg" aria-label="Ampliar paso 1">
+            <img src="../imagenes/estrategia/nueva-1.jpg" alt="Nueva estrategia de marca: elegir la marca a la que pertenece" loading="lazy" width="1385" height="593">
+          </button>
+          <figcaption>Elegís la marca a la que pertenece la estrategia.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/estrategia/nueva-2.jpg" aria-label="Ampliar paso 2">
+            <img src="../imagenes/estrategia/nueva-2.jpg" alt="Nueva estrategia: nombre, objetivo de la marca y público objetivo" loading="lazy" width="1385" height="593">
+          </button>
+          <figcaption>Le ponés un nombre y cargás el objetivo de la marca y su público objetivo.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/estrategia/nueva-3.jpg" aria-label="Ampliar paso 3">
+            <img src="../imagenes/estrategia/nueva-3.jpg" alt="Nueva estrategia: tono de comunicación, pilares de la marca y restricciones" loading="lazy" width="1385" height="593">
+          </button>
+          <figcaption>Elegís el tono de comunicación, sumás los pilares de la marca y, si querés, qué evitar en su comunicación.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
+
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Cargá una estrategia a partir de un objetivo.</span></li>
+      <li><span>Elegís la marca y cargás una estrategia a partir de un objetivo.</span></li>
+      <li><span>Completás el público objetivo, el tono de comunicación y los pilares; y, si querés, qué evitar.</span></li>
       <li><span>Desde ese momento, la IA usa esa estrategia como marco al generar ideas, copys u otros contenidos de la marca.</span></li>
     </ol>
   </div>

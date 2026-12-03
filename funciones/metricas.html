@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -147,29 +147,46 @@
       <p class="funcion-sub">Visualizaciones, alcance e interacciones de Instagram, con los mismos números que Meta Business Suite.</p>
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20M%C3%A9tricas%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
-    <div class="funcion-hero-media hero-rich" aria-hidden="true">
-      <div class="feat-window">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Métricas · Nuba</span>
+    <div class="funcion-hero-media" aria-hidden="true">
+      <!-- réplica simplificada del Dashboard de métricas de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav">Contenido y public…</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav app-mock-open">Métricas y reportes</span>
+          <span class="app-mock-sub app-mock-active">Métricas</span>
+          <span class="app-mock-sub">IA de Métricas</span>
+          <span class="app-mock-sub">Informes</span>
         </div>
-        <div class="feat-kpi-row">
-          <div class="feat-kpi"><span>Visualizaciones</span><b data-count="24.1" data-decimals="1" data-suffix="K">0K</b></div>
-          <div class="feat-kpi"><span>Alcance</span><b data-count="18.6" data-decimals="1" data-suffix="K">0K</b></div>
-          <div class="feat-kpi"><span>Interacciones</span><b data-count="1240" data-decimals="0" data-suffix="">0</b></div>
-          <div class="feat-kpi"><span>Engagement</span><b data-count="6.8" data-decimals="1" data-suffix="%">0%</b></div>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Nodo Tech</span>
+            <span class="app-mock-search">Buscar…</span>
+          </div>
+          <div class="app-mock-body">
+            <div class="app-mock-head">
+              <div><b>Dashboard</b><small>Actualizado hace 5 horas · se actualiza solo dos veces por día</small></div>
+              <div class="app-mock-actions"><span class="app-mock-btn app-mock-ghost">↻ Actualizar métricas</span></div>
+            </div>
+            <div class="app-mock-seg"><span class="on">Total</span><span>Facebook</span><span>Instagram</span></div>
+            <div class="app-mock-stats reveal-stagger in">
+              <div class="mstat"><small>Visualizaciones</small><b data-count="18420">18.420</b></div>
+              <div class="mstat"><small>Alcance</small><b data-count="12960">12.960</b></div>
+              <div class="mstat"><small>Interacciones</small><b data-count="836">836</b><em>Engagement 4.1%</em></div>
+              <div class="mstat"><small>Publicaciones</small><b data-count="24">24</b></div>
+            </div>
+            <div class="app-mock-insights">
+              <div class="mbox"><b>Mejor horario</b><span><i>Viernes 11hs</i><em>7.1%</em></span><span><i>Martes 13hs</i><em>6.3%</em></span><span><i>Jueves 16hs</i><em>6.2%</em></span></div>
+              <div class="mbox"><b>Mejor formato</b><span><i>Reel</i><em>4.1%</em></span><span><i>Carrusel</i><em>3.6%</em></span><span><i>Publicación</i><em>3.2%</em></span></div>
+              <div class="mbox"><b>Hashtags</b><span><i>#pymes</i><em>12.1%</em></span><span><i>#tecnologia</i><em>7.1%</em></span><span><i>#casosdeexito</i><em>6.2%</em></span></div>
+            </div>
+          </div>
         </div>
-        <svg class="feat-chart" viewBox="0 0 320 90" preserveAspectRatio="none">
-          <polyline class="feat-chart-fill" points="0,70 40,60 80,64 120,40 160,46 200,22 240,30 280,12 320,18 320,90 0,90"/>
-          <polyline class="feat-chart-line" points="0,70 40,60 80,64 120,40 160,46 200,22 240,30 280,12 320,18"/>
-        </svg>
-      </div>
-      <div class="feat-float feat-float-metrics">
-        <span class="feat-float-label">Interpretación de la IA</span>
-        <div class="feat-float-row"><b>Fortalezas</b><p>Los Reels del jueves duplican el alcance promedio.</p></div>
-        <div class="feat-float-row"><b>Oportunidades</b><p>Las Stories con encuesta suben el engagement un 40%.</p></div>
       </div>
     </div>
   </div>
@@ -186,63 +203,71 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app con la agencia, la marca y los hashtags propios reemplazados por datos ficticios -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Conectá el Instagram de la marca</h3>
-        <p>Una vez conectado, los números se actualizan solos.</p>
-      </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la conexión del Instagram de una marca -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: conexión de Instagram de una marca</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Dashboard</span>
         <h3>Visualizaciones, alcance e interacciones</h3>
-        <p>Los números de cada publicación de los últimos 90 días, actualizados dos veces por día.</p>
+        <p>Los totales de la marca de un vistazo, con el engagement calculado. Filtrás por red (total, Facebook o Instagram), por tipo de contenido y por fecha de publicación. Los números se actualizan solos dos veces por día, o cuando tocás «Actualizar métricas».</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de las métricas de una publicación -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: métricas de una publicación</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="funcion-feature">
-      <div class="funcion-feature-text">
-        <h3>El mejor horario, el mejor formato</h3>
-        <p>Y los hashtags que más funcionan para esa marca.</p>
-      </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de las recomendaciones de horario, formato y hashtags -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--orange-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: mejor horario, formato y hashtags</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/metricas/dashboard.jpg" aria-label="Ampliar captura del dashboard de métricas">
+        <img src="../imagenes/metricas/dashboard.jpg" alt="Dashboard de métricas con visualizaciones, alcance, interacciones y publicaciones, y filtros por red y fecha" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
     <div class="funcion-feature funcion-feature-reverse">
       <div class="funcion-feature-text">
-        <h3>Comparar dos períodos</h3>
-        <p>Mirá cómo evolucionó la cuenta entre un período y otro.</p>
+        <span class="funcion-feature-tag">Cuenta</span>
+        <h3>Como en el panel de Meta</h3>
+        <p>Las métricas de la cuenta de los últimos 28 días con los mismos números que Meta: alcance, vistas, visitas al perfil, cuentas que interactuaron, me gusta, comentarios, compartidos, guardados y clics en enlaces. Más abajo, el desglose por canal y día por día.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la comparación de dos períodos -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--cream)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: comparación de dos períodos</span>
-        </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/metricas/cuenta.jpg" aria-label="Ampliar captura de las métricas de la cuenta">
+        <img src="../imagenes/metricas/cuenta.jpg" alt="Métricas de la cuenta de Instagram de los últimos 28 días, por canal y por día" loading="lazy" width="1385" height="649">
+      </button>
+    </div>
+
+    <div class="funcion-feature">
+      <div class="funcion-feature-text">
+        <span class="funcion-feature-tag">Qué funciona</span>
+        <h3>El mejor horario, el mejor formato</h3>
+        <p>Según el engagement de lo ya publicado: qué días y horarios rinden más, qué formato funciona mejor y los hashtags que más funcionan para esa marca. Y abajo, para comparar dos períodos entre sí.</p>
+      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/metricas/mejor-horario.jpg" aria-label="Ampliar captura de mejor horario, formato y hashtags">
+        <img src="../imagenes/metricas/mejor-horario.jpg" alt="Mejor horario, mejor formato y hashtags que mejor funcionan, y la comparación de dos períodos" loading="lazy" width="1385" height="649">
+      </button>
+    </div>
+
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>Cada publicación, con su evolución</h3>
+        <p>La tabla de todas las publicaciones con sus números. Tocás una fila y ves cuánto sumó cada día.</p>
+      </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0"><b>1</b>Detalle por publicación</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1"><b>2</b>Día por día</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/metricas/publicaciones.jpg" aria-label="Ampliar paso 1">
+            <img src="../imagenes/metricas/publicaciones.jpg" alt="Tabla con cada publicación, su tipo, fecha, visualizaciones, alcance e interacciones" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>Cada publicación con su tipo, fecha, visualizaciones, alcance e interacciones.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/metricas/dia-por-dia.jpg" aria-label="Ampliar paso 2">
+            <img src="../imagenes/metricas/dia-por-dia.jpg" alt="Evolución de un reel: cuántas visualizaciones, alcance, me gusta e interacciones sumó cada día" loading="lazy" width="1385" height="649">
+          </button>
+          <figcaption>La evolución de un reel: cuánto sumó cada día desde que se publicó.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
+
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 
 <section class="section-light">
   <div class="wrap funcion-block reveal">
@@ -251,7 +276,7 @@
       <li><span>Conectá el Instagram de la marca.</span></li>
       <li><span>Mirá visualizaciones, alcance, interacciones y más (se actualizan dos veces por día).</span></li>
       <li><span>Consultá el mejor horario y el mejor formato para publicar, y los hashtags que más funcionan.</span></li>
-      <li><span>Comparás dos períodos.</span></li>
+      <li><span>Comparás dos períodos y abrís cada publicación para ver cuánto sumó cada día.</span></li>
     </ol>
   </div>
 </section>

@@ -24,8 +24,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=32">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=45">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -147,29 +147,44 @@
       <p class="funcion-sub">Previsualizá cómo se va a ver el feed antes de publicar nada.</p>
       <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20Vista%20previa%20de%20Instagram%20de%20ContentOS" class="btn-primary" target="_blank" rel="noopener">Pedí una demo</a>
     </div>
-    <div class="funcion-hero-media hero-rich" aria-hidden="true">
-      <div class="feat-window feat-window-ig">
-        <div class="feat-window-head">
-          <span class="feat-dot" style="--d:var(--violet-light)"></span>
-          <span class="feat-dot" style="--d:var(--orange-light)"></span>
-          <span class="feat-dot" style="--d:var(--pink)"></span>
-          <span class="feat-window-title">Vista previa · Nuba</span>
+    <div class="funcion-hero-media" aria-hidden="true">
+      <!-- réplica simplificada de la Vista previa del feed de la app, con datos ficticios -->
+      <div class="app-mock">
+        <div class="app-mock-side">
+          <div class="app-mock-brand"><span class="app-mock-logo"></span>ContentOS</div>
+          <span class="app-mock-nav">Panel</span>
+          <span class="app-mock-nav">Gestión de marcas</span>
+          <span class="app-mock-nav">Estrategia</span>
+          <span class="app-mock-nav app-mock-open">Contenido y public…</span>
+          <span class="app-mock-sub app-mock-active">Vista previa IG</span>
+          <span class="app-mock-nav">Creación con IA</span>
+          <span class="app-mock-nav">Recursos e ideas</span>
+          <span class="app-mock-nav">Gestión y control</span>
+          <span class="app-mock-nav">Métricas y reportes</span>
         </div>
-        <div class="feat-ig-profile">
-          <div class="feat-ig-avatar"></div>
-          <div class="feat-ig-stats">
-            <div><b>128</b><span>Publicaciones</span></div>
-            <div><b>4.280</b><span>Seguidores</span></div>
-            <div><b>312</b><span>Siguiendo</span></div>
+        <div class="app-mock-main">
+          <div class="app-mock-top">
+            <span class="app-mock-select">Nuba (ADMIN)</span>
+            <span class="app-mock-select app-mock-grow">Bruma velas artesanales</span>
+            <span class="app-mock-search">Buscar…</span>
           </div>
-        </div>
-        <div class="feat-ig-grid">
-          <div class="feat-ig-post" style="--c:var(--violet-light)"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.5"/><path d="M5.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/></svg></div>
-          <div class="feat-ig-post" style="--c:var(--pink)"><svg viewBox="0 0 24 24"><path d="M10 3h4v2.5l1.5 2V20a1 1 0 01-1 1h-5a1 1 0 01-1-1V7.5l1.5-2z"/><path d="M10 5.5h4"/></svg></div>
-          <div class="feat-ig-post feat-ig-planned" style="--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6z"/></svg><span>Planificado</span></div>
-          <div class="feat-ig-post" style="--c:var(--cream)"><svg viewBox="0 0 24 24"><path d="M3 18l5-8 4 5 2-3 7 6z"/><circle cx="17" cy="7" r="2"/></svg></div>
-          <div class="feat-ig-post feat-ig-planned" style="--c:var(--violet-light)"><svg viewBox="0 0 24 24"><path d="M6 20c-1-7 3-13 12-15-1 9-5 14-12 15z"/><path d="M8 18c2-4 5-7 9-9"/></svg><span>Planificado</span></div>
-          <div class="feat-ig-post" style="--c:var(--pink)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M4.2 4.2l1.5 1.5M18.3 18.3l1.5 1.5M3 12h2M19 12h2M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></svg></div>
+          <div class="app-mock-body app-mock-vp">
+            <div class="vp-info">
+              <b>Vista previa del feed</b><small>Cómo se verá el Instagram de la marca este mes.</small>
+              <span class="vp-month">‹ Diciembre ›</span>
+              <span class="vp-line"><strong>9</strong> piezas planificadas</span>
+              <span class="vp-line"><strong>25</strong> posts reales en el feed</span>
+              <span class="app-mock-btn app-mock-ghost">Compartir con marca</span>
+            </div>
+            <div class="vp-phone">
+              <div class="vp-prof"><i>BV</i><span><b>Bruma velas</b><small>Decoración y hogar</small></span></div>
+              <div class="vp-grid reveal-stagger in">
+                <span class="plan">Regalos de fin de año</span><span class="plan">Ritual de noche</span><span class="plan">Nueva línea cítrica</span>
+                <span class="real r1"></span><span class="real r2"></span><span class="real r3"></span>
+                <span class="real r4"></span><span class="real r5"></span><span class="real r6"></span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -187,42 +202,57 @@
   <div class="wrap funcion-feature-wrap reveal">
     <h2>Así se ve</h2>
 
+    <!-- Capturas reales de la app: la marca, el logo y las fotos del feed se reemplazaron por datos e imágenes ficticias -->
     <div class="funcion-feature">
       <div class="funcion-feature-text">
-        <h3>Elegí la marca</h3>
-        <p>Seleccioná sobre qué marca querés previsualizar el feed.</p>
+        <span class="funcion-feature-tag">Vista previa</span>
+        <h3>El feed del mes, antes de publicar</h3>
+        <p>Elegís el mes y ves el perfil de Instagram de la marca como lo vería un seguidor: las piezas planificadas en el Calendario arriba, marcadas como «Planificado», y abajo los últimos posts reales de la cuenta. Con «Compartir con marca» se la mostrás al cliente.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la selección de marca en Vista previa de Instagram -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--pink)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: selección de marca</span>
-        </div>
-      </div>
+      <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/vista-previa/pantalla.jpg" aria-label="Ampliar captura de la vista previa del feed">
+        <img src="../imagenes/vista-previa/pantalla.jpg" alt="Vista previa del feed: perfil de la marca, cantidad de posts reales y piezas planificadas del mes, y la grilla al costado" loading="lazy" width="1385" height="649">
+      </button>
     </div>
 
-    <div class="funcion-feature funcion-feature-reverse">
-      <div class="funcion-feature-text">
-        <h3>Mirá la grilla completa</h3>
-        <p>Lo ya publicado y lo programado, juntos y en orden — así el equipo revisa la estética general del perfil antes de que algo salga publicado.</p>
+    <div class="shot-steps">
+      <div class="shot-steps-head">
+        <h3>La grilla, como en el celular</h3>
+        <p>Lo planificado se apoya sobre lo ya publicado, así revisás la estética del feed completo.</p>
       </div>
-      <div class="funcion-shot">
-        <!-- PENDIENTE: captura de la grilla combinando contenido publicado y programado -->
-        <div class="funcion-shot-placeholder" style="--pcolor:var(--violet-light)">
-          <div class="funcion-shot-placeholder-icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <span>Captura pendiente: grilla con contenido publicado y programado juntos</span>
-        </div>
+      <div class="shot-steps-tabs" role="tablist">
+        <button type="button" class="shot-steps-tab on" role="tab" aria-selected="true" data-step="0">Lo planificado</button>
+        <button type="button" class="shot-steps-tab" role="tab" aria-selected="false" data-step="1">Con el feed real</button>
+      </div>
+      <div class="shot-steps-panes">
+        <figure class="shot-steps-pane shot-steps-pane-narrow on" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/vista-previa/feed-perfil.png" aria-label="Ampliar la grilla con lo planificado">
+            <img src="../imagenes/vista-previa/feed-perfil.png" alt="Perfil de Instagram simulado con las piezas planificadas del mes arriba de la grilla" loading="lazy" width="569" height="814">
+          </button>
+          <figcaption>Arriba de la grilla, las piezas planificadas del mes con su título.</figcaption>
+        </figure>
+        <figure class="shot-steps-pane shot-steps-pane-narrow" role="tabpanel">
+          <button type="button" class="funcion-shot funcion-shot-zoom" data-zoom="../imagenes/vista-previa/feed-mezcla.png" aria-label="Ampliar la grilla con el feed real">
+            <img src="../imagenes/vista-previa/feed-mezcla.png" alt="Piezas planificadas seguidas de los posts ya publicados en la cuenta" loading="lazy" width="569" height="814">
+          </button>
+          <figcaption>Debajo, los últimos posts reales de la cuenta, con el ícono de reel cuando corresponde.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
+<div class="zoom-overlay" id="zoomOverlay" aria-hidden="true">
+  <button type="button" class="zoom-close" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
+
 <section class="section-light">
   <div class="wrap funcion-block reveal">
     <h2>Cómo se usa</h2>
     <ol class="funcion-steps">
-      <li><span>Elegí la marca.</span></li>
-      <li><span>Mirá cómo se ve la grilla con lo publicado y lo programado juntos.</span></li>
+      <li><span>Elegís la marca y el mes.</span></li>
+      <li><span>Mirás cómo se ve la grilla con lo planificado arriba y lo ya publicado abajo.</span></li>
+      <li><span>Si algo no cierra, vas al Calendario a ajustarlo, o compartís la vista previa con la marca.</span></li>
     </ol>
   </div>
 </section>
