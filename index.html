@@ -98,17 +98,112 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=32">
 </head>
 <body>
     <nav class="nav" id="nav">
  <div class="wrap nav-inner">
- <a href="#" class="logo"><img src="imagenes/logo-horizontal.png" alt="ContentOS" class="logo-img"></a>
+ <a href="index.html" class="logo"><img src="imagenes/logo-horizontal.png" alt="ContentOS" class="logo-img"></a>
   <div class="nav-links" id="navLinks">
     <a href="#modulos">Producto</a>
-    <a href="#modulos-grid">Módulos</a>
+    <div class="nav-item nav-item-mega" id="navMegaItem">
+      <button type="button" class="nav-mega-trigger" id="navMegaTrigger" aria-haspopup="true" aria-expanded="false" aria-controls="navMega">
+        Funciones
+        <svg class="nav-mega-caret" viewBox="0 0 24 24" width="11" height="11"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="nav-mega" id="navMega">
+        <div class="nav-mega-inner">
+          <div class="nav-mega-col">
+            <span class="nav-mega-col-title">Gestión de marca</span>
+            <a class="nav-mega-item" href="funciones/clientes-marcas.html">
+              <span class="nav-mega-icon" style="--bg:rgba(92,27,87,.25);--c:var(--violet-light)"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 19c0-3.6 2.9-6.4 6.5-6.4s6.5 2.8 6.5 6.4"/><circle cx="17" cy="6" r="2.4"/><path d="M14.5 12.6c2.9.3 5 2.6 5 5.5"/></svg></span>
+              <span class="nav-mega-text"><b>Clientes / Marcas</b><small>Fichas de marca e import masivo</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/estrategia.html">
+              <span class="nav-mega-icon" style="--bg:rgba(92,27,87,.25);--c:var(--violet-light)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="nav-mega-text"><b>Estrategia</b><small>El plan de cada marca</small></span>
+            </a>
+          </div>
+          <div class="nav-mega-col">
+            <span class="nav-mega-col-title">Contenido y publicación</span>
+            <a class="nav-mega-item" href="funciones/calendario.html">
+              <span class="nav-mega-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2.4"/><path d="M3 9.5h18"/><path d="M7.5 2.5v4M16.5 2.5v4"/></svg></span>
+              <span class="nav-mega-text"><b>Calendario</b><small>Planificá y programá publicaciones</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/vista-previa-instagram.html">
+              <span class="nav-mega-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 7h4M10 11h4M10 15h2"/></svg></span>
+              <span class="nav-mega-text"><b>Vista previa de Instagram</b><small>Mirá el feed antes de publicar</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/campanas.html">
+              <span class="nav-mega-icon" style="--bg:rgba(232,91,30,.18);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M3 10v4a1 1 0 001 1h2l4 4V5L6 9H4a1 1 0 00-1 1z"/><path d="M15 8.5a4 4 0 010 7"/></svg></span>
+              <span class="nav-mega-text"><b>Campañas</b><small>Varias publicaciones, un objetivo</small></span>
+            </a>
+          </div>
+          <div class="nav-mega-col">
+            <span class="nav-mega-col-title">Creación con IA</span>
+            <a class="nav-mega-item" href="funciones/centro-de-ia.html">
+              <span class="nav-mega-icon" style="--bg:rgba(232,91,30,.18);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.1 4.5 4.9.7-3.5 3.5.8 5-4.3-2.3-4.3 2.3.8-5-3.5-3.5 4.9-.7z"/></svg></span>
+              <span class="nav-mega-text"><b>Centro de IA</b><small>Ideas, copys, hooks y estrategia</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/bibliotecas.html">
+              <span class="nav-mega-icon" style="--bg:rgba(244,240,170,.16);--c:var(--cream)"><svg viewBox="0 0 24 24"><path d="M4 4h5.5v16H4z"/><path d="M11.5 4H16a2 2 0 012 2v12a2 2 0 01-2 2h-4.5z"/><path d="M9.5 8h0M9.5 12h0"/></svg></span>
+              <span class="nav-mega-text"><b>Bibliotecas</b><small>Todo lo generado, reutilizable</small></span>
+            </a>
+          </div>
+          <div class="nav-mega-col">
+            <span class="nav-mega-col-title">Gestión y control</span>
+            <a class="nav-mega-item" href="funciones/produccion.html">
+              <span class="nav-mega-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+              <span class="nav-mega-text"><b>Producción</b><small>Tablero de tareas del equipo</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/aprobaciones.html">
+              <span class="nav-mega-icon" style="--bg:rgba(244,240,170,.16);--c:var(--cream)"><svg viewBox="0 0 24 24"><path d="M9 12.5l2.2 2.2L16 9.5"/><circle cx="12" cy="12" r="9.2"/></svg></span>
+              <span class="nav-mega-text"><b>Aprobaciones</b><small>Tu cliente aprueba por link</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/notificaciones.html">
+              <span class="nav-mega-icon" style="--bg:rgba(232,91,30,.18);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 00-5 5v3.5c0 1-.4 2-1.2 2.7L4 16h16l-1.8-1.8c-.8-.7-1.2-1.7-1.2-2.7V8a5 5 0 00-5-5z"/><path d="M9.5 19a2.5 2.5 0 005 0"/></svg></span>
+              <span class="nav-mega-text"><b>Notificaciones</b><small>Te avisa lo importante</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/reuniones.html">
+              <span class="nav-mega-icon" style="--bg:rgba(244,240,170,.16);--c:var(--cream)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18"/><circle cx="9" cy="14" r="1.6"/><path d="M6.5 18c0-1.6 1.1-2.6 2.5-2.6s2.5 1 2.5 2.6"/></svg></span>
+              <span class="nav-mega-text"><b>Reuniones</b><small>Agenda + Google Calendar</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/contabilidad.html">
+              <span class="nav-mega-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.4 1.2-2.2 2.5-2.2s2.5.7 2.5 1.8-1 1.6-2.5 1.9-2.5.8-2.5 1.9 1.1 1.8 2.5 1.8 2.5-.8 2.5-2.2"/></svg></span>
+              <span class="nav-mega-text"><b>Contabilidad</b><small>Cobros, gastos y rentabilidad</small></span>
+            </a>
+          </div>
+          <div class="nav-mega-col">
+            <span class="nav-mega-col-title">Archivos</span>
+            <a class="nav-mega-item" href="funciones/archivos.html">
+              <span class="nav-mega-icon" style="--bg:rgba(232,91,30,.18);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 016.5 4h4l2 2.5H19a2 2 0 012 2v9a2.5 2.5 0 01-2.5 2.5h-12A2.5 2.5 0 014 17.5z"/></svg></span>
+              <span class="nav-mega-text"><b>Archivos</b><small>Multimedia, notas y Drive</small></span>
+            </a>
+          </div>
+          <div class="nav-mega-col">
+            <span class="nav-mega-col-title">Métricas y reportes</span>
+            <a class="nav-mega-item" href="funciones/metricas.html">
+              <span class="nav-mega-icon" style="--bg:rgba(92,27,87,.25);--c:var(--violet-light)"><svg viewBox="0 0 24 24"><path d="M4 19V10M11 19V5M18 19v-7"/><path d="M3 19h18"/></svg></span>
+              <span class="nav-mega-text"><b>Métricas reales de Instagram</b><small>Números reales de Instagram</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/ia-metricas.html">
+              <span class="nav-mega-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><path d="M4 4h16v13.5H8.5L4 21z"/><path d="M8 9h8M8 12.5h5"/></svg></span>
+              <span class="nav-mega-text"><b>IA de Métricas</b><small>La IA interpreta tus números</small></span>
+            </a>
+            <a class="nav-mega-item" href="funciones/informe-mensual.html">
+              <span class="nav-mega-icon" style="--bg:rgba(92,27,87,.25);--c:var(--violet-light)"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12h6M9 15h6M9 9h3"/></svg></span>
+              <span class="nav-mega-text"><b>Informe mensual</b><small>Informe en PDF por marca</small></span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-mega-footer">
+          <a class="nav-mega-all" href="funciones/index.html">Ver todas las funciones →</a>
+        </div>
+      </div>
+    </div>
     <a href="#como-funciona">Cómo funciona</a>
     <a href="#roles">Roles</a>
+    <a href="#equipo">Quiénes somos</a>
     <a href="#faq">FAQ</a>
   </div>
 <a href="https://wa.me/5493534134593?text=Hola%2C%20quiero%20pedir%20una%20demo%20de%20ContentOS" class="nav-cta" target="_blank" rel="noopener">Pedí tu demo</a>
@@ -124,88 +219,80 @@
   <div class="wrap hero-grid">
     <div class="reveal in">
       <span class="eyebrow">Para agencias y community managers</span>
-      <h1 class="hero-title"> La plataforma que conecta <span class="accent">toda tu operación de contenido </span></h1>
+      <h1 class="hero-title">La plataforma que conecta <span class="accent">toda tu operación de contenido</span></h1>
       <p class="hero-sub">Planificá, generá con IA, producí, aprobá, publicá y medí — todo en un solo lugar, con métricas reales de Instagram. Se acabaron las planillas, el WhatsApp desordenado y las capturas de pantalla.</p>
       <div class="hero-ctas">
-<a href="https://app.contentos.com.ar/login" class="btn-primary">Ingresá acá</a>       <a href="#como-funciona" class="btn-secondary">Ver cómo funciona</a>
+        <a href="https://app.contentos.com.ar/login" class="btn-primary">Ingresá acá</a>
+        <a href="#como-funciona" class="btn-secondary">Ver cómo funciona</a>
       </div>
       <a class="hero-respaldo" href="https://www.unvm.edu.ar/noticias/general/programa-expande-unvm-15-startups-seleccionadas/" target="_blank" rel="noopener">
         <span class="hero-respaldo-sello">UNVM</span>
         <span>Startup seleccionada por el <strong>Programa eXpande</strong> de la Universidad Nacional de Villa María y AERCA</span>
       </a>
     </div>
-    <div class="reveal in">
-  <div class="mockup">
-  <div class="mockup-head">
-    <span class="mockup-dot"></span><span class="mockup-dot"></span><span class="mockup-dot"></span>
-    <span class="mockup-title">calendario · ContentOS_ar</span>
-  </div>
-
-  <div class="cal-topbar">
-    <span class="cal-month">Agosto 2026</span>
-    <div class="cal-nav"><span>‹</span><span>›</span></div>
-  </div>
-
-  <div class="cal-weekdays">
-    <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
-  </div>
-
-  <div class="cal-grid">
-    <div class="cal-cell other">27</div>
-    <div class="cal-cell other">28</div>
-    <div class="cal-cell other">29</div>
-    <div class="cal-cell other">30</div>
-    <div class="cal-cell other">31</div>
-    <div class="cal-cell">1</div>
-    <div class="cal-cell">2</div>
-
-    <div class="cal-cell">3</div>
-    <div class="cal-cell">4</div>
-    <div class="cal-cell">5</div>
-    <div class="cal-cell">6</div>
-    <div class="cal-cell">7</div>
-    <div class="cal-cell">8</div>
-    <div class="cal-cell">9</div>
-
-    <div class="cal-cell">10</div>
-    <div class="cal-cell">11</div>
-    <div class="cal-cell">12</div>
-    <div class="cal-cell today">13<span class="cal-dots"><i class="d-pink"></i><i class="d-orange"></i><i class="d-cream"></i></span></div>
-    <div class="cal-cell">14<span class="cal-dots"><i class="d-pink"></i></span></div>
-    <div class="cal-cell">15</div>
-    <div class="cal-cell">16</div>
-
-    <div class="cal-cell">17</div>
-    <div class="cal-cell">18<span class="cal-dots"><i class="d-orange"></i><i class="d-cream"></i></span></div>
-    <div class="cal-cell">19</div>
-    <div class="cal-cell">20</div>
-    <div class="cal-cell">21</div>
-    <div class="cal-cell">22<span class="cal-dots"><i class="d-cream"></i></span></div>
-    <div class="cal-cell">23</div>
-
-    <div class="cal-cell">24</div>
-    <div class="cal-cell">25</div>
-    <div class="cal-cell">26</div>
-    <div class="cal-cell">27<span class="cal-dots"><i class="d-pink"></i><i class="d-orange"></i></span></div>
-    <div class="cal-cell">28</div>
-    <div class="cal-cell">29</div>
-    <div class="cal-cell">30</div>
-
-    <div class="cal-cell">31</div>
-    <div class="cal-cell other">1</div>
-    <div class="cal-cell other">2</div>
-    <div class="cal-cell other">3</div>
-    <div class="cal-cell other">4</div>
-    <div class="cal-cell other">5</div>
-    <div class="cal-cell other">6</div>
-  </div>
-
-  <div class="cal-today-panel">
-    <div class="cal-today-label">Hoy · 13 ago</div>
-    <div class="mockup-card c1"><b>Reel — lanzamiento línea</b><small>Asignado a Cami · Borrador</small></div>
-    <div class="mockup-card c2"><b>Carrusel — tips de uso</b><small>Esperando cliente · En revisión</small></div>
-  </div>
-</div>
+    <div class="reveal in" aria-hidden="true">
+      <div class="mockup">
+        <div class="mockup-head">
+          <span class="mockup-dot"></span><span class="mockup-dot"></span><span class="mockup-dot"></span>
+          <span class="mockup-title">calendario · ContentOS_ar</span>
+        </div>
+        <div class="cal-topbar">
+          <span class="cal-month">Agosto 2026</span>
+          <div class="cal-nav"><span>‹</span><span>›</span></div>
+        </div>
+        <div class="cal-weekdays">
+          <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+        </div>
+        <div class="cal-grid">
+          <div class="cal-cell other">27</div>
+          <div class="cal-cell other">28</div>
+          <div class="cal-cell other">29</div>
+          <div class="cal-cell other">30</div>
+          <div class="cal-cell other">31</div>
+          <div class="cal-cell">1</div>
+          <div class="cal-cell">2</div>
+          <div class="cal-cell">3</div>
+          <div class="cal-cell">4</div>
+          <div class="cal-cell">5</div>
+          <div class="cal-cell">6</div>
+          <div class="cal-cell">7</div>
+          <div class="cal-cell">8</div>
+          <div class="cal-cell">9</div>
+          <div class="cal-cell">10</div>
+          <div class="cal-cell">11</div>
+          <div class="cal-cell">12</div>
+          <div class="cal-cell today">13<span class="cal-dots"><i class="d-pink"></i><i class="d-orange"></i><i class="d-cream"></i></span></div>
+          <div class="cal-cell">14<span class="cal-dots"><i class="d-pink"></i></span></div>
+          <div class="cal-cell">15</div>
+          <div class="cal-cell">16</div>
+          <div class="cal-cell">17</div>
+          <div class="cal-cell">18<span class="cal-dots"><i class="d-orange"></i><i class="d-cream"></i></span></div>
+          <div class="cal-cell">19</div>
+          <div class="cal-cell">20</div>
+          <div class="cal-cell">21</div>
+          <div class="cal-cell">22<span class="cal-dots"><i class="d-cream"></i></span></div>
+          <div class="cal-cell">23</div>
+          <div class="cal-cell">24</div>
+          <div class="cal-cell">25</div>
+          <div class="cal-cell">26</div>
+          <div class="cal-cell">27<span class="cal-dots"><i class="d-pink"></i><i class="d-orange"></i></span></div>
+          <div class="cal-cell">28</div>
+          <div class="cal-cell">29</div>
+          <div class="cal-cell">30</div>
+          <div class="cal-cell">31</div>
+          <div class="cal-cell other">1</div>
+          <div class="cal-cell other">2</div>
+          <div class="cal-cell other">3</div>
+          <div class="cal-cell other">4</div>
+          <div class="cal-cell other">5</div>
+          <div class="cal-cell other">6</div>
+        </div>
+        <div class="cal-today-panel">
+          <div class="cal-today-label">Hoy · 13 ago</div>
+          <div class="mockup-card c1"><b>Reel — lanzamiento línea</b><small>Asignado a Cami · Borrador</small></div>
+          <div class="mockup-card c2"><b>Carrusel — tips de uso</b><small>Esperando cliente · En revisión</small></div>
+        </div>
+      </div>
     </div>
   </div>
 </header>
@@ -213,7 +300,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">El problema real</span>
-           <h2>Hoy gestionás tus marcas entre múltiples herramientas. ContentOS las reúne en un solo lugar.</h2>
+      <h2>Hoy gestionás tus marcas entre múltiples herramientas. ContentOS las reúne en un solo lugar.</h2>
     </div>
     <div class="ps-grid">
       <div class="ps-card problem reveal">
@@ -239,115 +326,379 @@
     </div>
   </div>
 </section>
+
+<section class="section-dark" id="rulo">
+  <div class="wrap rulo-row">
+    <div class="section-head reveal">
+      <span class="eyebrow">Tu asistente</span>
+      <h2>Preguntale a Rulo, no busques en un manual</h2>
+      <p>Responde tus dudas sobre cómo funciona ContentOS, y puede crear o mover tareas directo por chat.</p>
+    </div>
+    <div class="rulo-side">
+    <div class="rulo-widget reveal" aria-hidden="true">
+      <div class="rulo-widget-head">
+        <span class="rulo-widget-ico"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.1 4.5 4.9.7-3.5 3.5.8 5-4.3-2.3-4.3 2.3.8-5-3.5-3.5 4.9-.7z"/></svg></span>
+        <div class="rulo-widget-title"><b>Rulo</b><span>Asistente de ContentOS</span></div>
+        <span class="rulo-widget-ctrl">⌄</span>
+        <span class="rulo-widget-ctrl">✕</span>
+      </div>
+      <div class="rulo-widget-body reveal-stagger">
+        <div class="rulo-msg user"><p>Rulo, ¿movés la tarea de diseño del reel a mañana?</p></div>
+        <div class="rulo-msg bot"><p>Listo, moví «Reel — lanzamiento» de hoy a mañana 14:00. ¿Aviso al diseñador?</p></div>
+        <div class="rulo-msg user"><p>Sí, avisale. ¿Y cómo veo qué aprobó el cliente esta semana?</p></div>
+        <div class="rulo-msg bot"><p>Andá al Centro de Aprobaciones: ahí ves cada publicación en revisión, aprobada o rechazada, con quién la aprobó.</p></div>
+      </div>
+      <div class="rulo-widget-input">
+        <span class="rulo-widget-input-field">Escribí tu pregunta…</span>
+        <span class="rulo-widget-send"><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2.5-7.5L3 11z"/></svg></span>
+      </div>
+    </div>
+    <span class="rulo-disclaimer">Ejemplo ilustrativo</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-light" id="metricas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Métricas reales de Instagram</span>
+      <h2>Los mismos números que Meta Business Suite, y alguien que te los explica</h2>
+      <p>Visualizaciones, alcance, interacciones y engagement de Instagram, medidos todos los días. Y la IA los interpreta en lenguaje claro: qué funciona, qué no y qué hacer.</p>
+    </div>
+    <div class="metrics-big reveal-stagger">
+      <div class="metrics-big-item"><b data-count="24.1" data-decimals="1" data-suffix="K">0K</b><span>Visualizaciones</span></div>
+      <div class="metrics-big-item"><b data-count="18.6" data-decimals="1" data-suffix="K">0K</b><span>Alcance</span></div>
+      <div class="metrics-big-item"><b data-count="1240" data-decimals="0" data-suffix="">0</b><span>Interacciones</span></div>
+      <div class="metrics-big-item"><b data-count="6.8" data-decimals="1" data-suffix="%">0%</b><span>Engagement</span></div>
+    </div>
+    <svg class="metrics-chart reveal" viewBox="0 0 320 90" preserveAspectRatio="none">
+      <polyline class="feat-chart-fill" points="0,70 40,60 80,64 120,40 160,46 200,22 240,30 280,12 320,18 320,90 0,90"/>
+      <polyline class="feat-chart-line" points="0,70 40,60 80,64 120,40 160,46 200,22 240,30 280,12 320,18"/>
+    </svg>
+    <p class="metrics-ai-note reveal"><b>La IA te dice:</b> “Los Reels del jueves duplican el alcance promedio. Las Stories con encuesta suben el engagement un 40%.”</p>
+  </div>
+</section>
+
+<section class="section-dark" id="permisos">
+  <div class="wrap">
+    <div class="perm-block reveal">
+     <div class="perm-row">
+      <div class="feat-text">
+        <span class="feat-kicker">Permisos a medida</span>
+        <h3>Vos decidís exactamente qué ve y qué edita cada rol</h3>
+        <p class="perm-intro">Elegí un rol y probá los interruptores — así es, área por área, como lo configura el Administrador.</p>
+      </div>
+      <div class="feat-visual">
+      <div class="feat-window perm-window">
+        <div class="feat-window-head">
+          <span class="feat-dot" style="--d:var(--violet-light)"></span>
+          <span class="feat-dot" style="--d:var(--orange-light)"></span>
+          <span class="feat-dot" style="--d:var(--pink)"></span>
+          <span class="feat-window-title">Permisos · Nuba</span>
+        </div>
+
+        <div class="perm-roles" id="permRoles">
+          <button type="button" class="perm-role-btn on" data-role="cm" aria-pressed="true">Community Manager</button>
+          <button type="button" class="perm-role-btn" data-role="disenador" aria-pressed="false">Diseñador</button>
+          <button type="button" class="perm-role-btn" data-role="copywriter" aria-pressed="false">Copywriter</button>
+          <button type="button" class="perm-role-btn" data-role="analista" aria-pressed="false">Analista</button>
+          <button type="button" class="perm-role-btn" data-role="cliente" aria-pressed="false">Cliente</button>
+        </div>
+
+        <div class="perm-panels">
+          <div class="perm-panel on" data-role-panel="cm">
+            <span class="perm-col-h"></span><span class="perm-col-h">Ver</span><span class="perm-col-h">Editar</span>
+            <span class="perm-row-label">Clientes / Marcas</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: ver Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: editar Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Calendario</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: ver Calendario"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: editar Calendario"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Centro de IA</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: ver Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: editar Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Aprobaciones</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: ver Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Community Manager: editar Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Contabilidad</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Community Manager: ver Contabilidad"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Community Manager: editar Contabilidad"><span class="perm-toggle-dot"></span></button>
+          </div>
+
+          <div class="perm-panel" data-role-panel="disenador">
+            <span class="perm-col-h"></span><span class="perm-col-h">Ver</span><span class="perm-col-h">Editar</span>
+            <span class="perm-row-label">Clientes / Marcas</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Diseñador: ver Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: editar Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Calendario</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Diseñador: ver Calendario"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: editar Calendario"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Centro de IA</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: ver Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: editar Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Aprobaciones</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Diseñador: ver Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: editar Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Contabilidad</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: ver Contabilidad"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Diseñador: editar Contabilidad"><span class="perm-toggle-dot"></span></button>
+          </div>
+
+          <div class="perm-panel" data-role-panel="copywriter">
+            <span class="perm-col-h"></span><span class="perm-col-h">Ver</span><span class="perm-col-h">Editar</span>
+            <span class="perm-row-label">Clientes / Marcas</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Copywriter: ver Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Copywriter: editar Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Calendario</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Copywriter: ver Calendario"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Copywriter: editar Calendario"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Centro de IA</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Copywriter: ver Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Copywriter: editar Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Aprobaciones</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Copywriter: ver Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Copywriter: editar Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Contabilidad</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Copywriter: ver Contabilidad"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Copywriter: editar Contabilidad"><span class="perm-toggle-dot"></span></button>
+          </div>
+
+          <div class="perm-panel" data-role-panel="analista">
+            <span class="perm-col-h"></span><span class="perm-col-h">Ver</span><span class="perm-col-h">Editar</span>
+            <span class="perm-row-label">Clientes / Marcas</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Analista: ver Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: editar Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Calendario</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Analista: ver Calendario"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: editar Calendario"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Centro de IA</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: ver Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: editar Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Aprobaciones</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: ver Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: editar Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Contabilidad</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: ver Contabilidad"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Analista: editar Contabilidad"><span class="perm-toggle-dot"></span></button>
+          </div>
+
+          <div class="perm-panel" data-role-panel="cliente">
+            <span class="perm-col-h"></span><span class="perm-col-h">Ver</span><span class="perm-col-h">Editar</span>
+            <span class="perm-row-label">Clientes / Marcas</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: ver Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: editar Clientes / Marcas"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Calendario</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: ver Calendario"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: editar Calendario"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Centro de IA</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: ver Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: editar Centro de IA"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Aprobaciones</span>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Cliente: ver Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle on" data-default="on" aria-pressed="true" aria-label="Cliente: editar Aprobaciones"><span class="perm-toggle-dot"></span></button>
+            <span class="perm-row-label">Contabilidad</span>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: ver Contabilidad"><span class="perm-toggle-dot"></span></button>
+            <button type="button" class="perm-toggle" data-default="off" aria-pressed="false" aria-label="Cliente: editar Contabilidad"><span class="perm-toggle-dot"></span></button>
+          </div>
+        </div>
+
+        <p class="perm-admin-note"><b>Administrador</b> ve y edita todo, siempre — por eso no tiene interruptores.</p>
+      </div>
+      </div>
+     </div>
+
+      <button type="button" class="perm-reset" id="permReset">↺ Restablecer a los valores por defecto</button>
+    </div>
+  </div>
+</section>
+
+<section class="section-light" id="portal-cliente">
+  <div class="wrap portal-row">
+    <div class="feat-text">
+      <span class="feat-kicker">Portal del cliente</span>
+      <h2>Tu cliente aprueba sin crear cuenta</h2>
+      <p>Le mandás un link, lo abre desde el celular y mira la pieza completa —carrusel incluido—. La aprueba o pide cambios con su nombre, y vos ves cuándo lo abrió.</p>
+    </div>
+    <div class="portal-phone-wrap reveal">
+      <div class="portal-phone">
+        <div class="portal-phone-bar"></div>
+        <div class="portal-phone-screen">
+          <div class="portal-phone-top"><span class="portal-phone-back">‹</span><b>Tu marca</b></div>
+          <div class="portal-phone-media"></div>
+          <p class="portal-phone-caption-bar"></p>
+          <p class="portal-phone-caption-bar short"></p>
+          <div class="portal-phone-actions">
+            <button type="button" class="portal-btn reject">Pedir cambios</button>
+            <button type="button" class="portal-btn approve">Aprobar</button>
+          </div>
+          <span class="portal-phone-badge">Sin crear cuenta</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="section-dark" id="modulos-grid">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Todo el producto</span>
+      <h2>16 módulos, un solo lugar para cada marca</h2>
+      <p>Desde la ficha de cada marca hasta la contabilidad, pasando por IA, aprobaciones y métricas reales de Instagram.</p>
+    </div>
+    <div class="mod-chip-row reveal-stagger">
+      <a class="mod-chip" href="funciones/clientes-marcas.html">
+        <span class="mod-chip-icon" style="--bg:rgba(92,27,87,.14);--c:var(--violet-light)"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 19c0-3.6 2.9-6.4 6.5-6.4s6.5 2.8 6.5 6.4"/><circle cx="17" cy="6" r="2.4"/><path d="M14.5 12.6c2.9.3 5 2.6 5 5.5"/></svg></span>
+        <span class="mod-chip-label"><b>Clientes / Marcas</b><small>Gestión de marca</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/calendario.html">
+        <span class="mod-chip-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2.4"/><path d="M3 9.5h18"/><path d="M7.5 2.5v4M16.5 2.5v4"/></svg></span>
+        <span class="mod-chip-label"><b>Calendario</b><small>Contenido y publicación</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/centro-de-ia.html">
+        <span class="mod-chip-icon" style="--bg:rgba(232,91,30,.14);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.1 4.5 4.9.7-3.5 3.5.8 5-4.3-2.3-4.3 2.3.8-5-3.5-3.5 4.9-.7z"/></svg></span>
+        <span class="mod-chip-label"><b>Centro de IA</b><small>Creación con IA</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/aprobaciones.html">
+        <span class="mod-chip-icon" style="--bg:rgba(244,240,170,.22);--c:#b8a92f"><svg viewBox="0 0 24 24"><path d="M9 12.5l2.2 2.2L16 9.5"/><circle cx="12" cy="12" r="9.2"/></svg></span>
+        <span class="mod-chip-label"><b>Aprobaciones</b><small>Gestión y control</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/archivos.html">
+        <span class="mod-chip-icon" style="--bg:rgba(232,91,30,.14);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 016.5 4h4l2 2.5H19a2 2 0 012 2v9a2.5 2.5 0 01-2.5 2.5h-12A2.5 2.5 0 014 17.5z"/></svg></span>
+        <span class="mod-chip-label"><b>Archivos</b><small>Multimedia y notas</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/metricas.html">
+        <span class="mod-chip-icon" style="--bg:rgba(92,27,87,.14);--c:var(--violet-light)"><svg viewBox="0 0 24 24"><path d="M4 19V10M11 19V5M18 19v-7"/><path d="M3 19h18"/></svg></span>
+        <span class="mod-chip-label"><b>Métricas de Instagram</b><small>Métricas y reportes</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/notificaciones.html">
+        <span class="mod-chip-icon" style="--bg:rgba(232,91,30,.14);--c:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 00-5 5v3.5c0 1-.4 2-1.2 2.7L4 16h16l-1.8-1.8c-.8-.7-1.2-1.7-1.2-2.7V8a5 5 0 00-5-5z"/><path d="M9.5 19a2.5 2.5 0 005 0"/></svg></span>
+        <span class="mod-chip-label"><b>Notificaciones</b><small>Gestión y control</small></span>
+      </a>
+      <a class="mod-chip" href="funciones/contabilidad.html">
+        <span class="mod-chip-icon" style="--bg:rgba(214,135,183,.18);--c:var(--pink)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.4 1.2-2.2 2.5-2.2s2.5.7 2.5 1.8-1 1.6-2.5 1.9-2.5.8-2.5 1.9 1.1 1.8 2.5 1.8 2.5-.8 2.5-2.2"/></svg></span>
+        <span class="mod-chip-label"><b>Contabilidad</b><small>Gestión y control</small></span>
+      </a>
+    </div>
+    <div class="mod-showmore-wrap">
+      <a href="funciones/index.html" class="btn-secondary">Ver todas las funciones</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     Grilla vieja de 16 módulos (reemplazada por el bloque de
+     chips de arriba + la página /funciones/index.html).
+     Se deja comentada por si se quiere volver a esta versión.
+     ==========================================================
+<section class="section-dark" id="modulos-grid-full">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Todo el producto</span>
 <h2>Todos los módulos. Un solo lugar para cada marca.</h2>      <p>Cada pieza de ContentOS resuelve una parte puntual del trabajo diario de la agencia — y todas comparten el mismo contexto de marca.</p>
     </div>
  <div class="mod-grid reveal-stagger" id="modGrid">
-  <div class="mod-card" style="--glow:var(--violet-light)" data-index="0" tabindex="0" role="button" aria-label="Ver detalle de Clientes / Marcas">
+  <a class="mod-card" style="--glow:var(--violet-light)" data-index="0" href="funciones/clientes-marcas.html" aria-label="Ver detalle de Clientes / Marcas">
     <div class="mod-num">01</div>
     <div class="mod-icon" style="--iconbg:rgba(92,27,87,.25);--iconcolor:var(--violet-light)"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 19c0-3.6 2.9-6.4 6.5-6.4s6.5 2.8 6.5 6.4"/><circle cx="17" cy="6" r="2.4"/><path d="M14.5 12.6c2.9.3 5 2.6 5 5.5"/></svg></div>
     <h4>Clientes / Marcas</h4>
-    <p>La ficha de cada marca, organizada en pestañas: Datos, Manual de marca, Comunicación y Negocio.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--pink)" data-index="1" tabindex="0" role="button" aria-label="Ver detalle de Calendario">
+    <p>Cada cliente con sus marcas y una ficha completa por marca. Cargalas a mano o importalas desde Excel, CSV o PDF.</p>
+  </a>
+  <a class="mod-card" style="--glow:var(--pink)" data-index="1" href="funciones/calendario.html" aria-label="Ver detalle de Calendario">
     <div class="mod-num">02</div>
     <div class="mod-icon" style="--iconbg:rgba(214,135,183,.18);--iconcolor:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2.4"/><path d="M3 9.5h18"/><path d="M7.5 2.5v4M16.5 2.5v4"/></svg></div>
     <h4>Calendario</h4>
-    <p>Planificación visual con estados: Borrador, En revisión, Aprobado, Programado, Publicado.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--orange-light)" data-index="2" tabindex="0" role="button" aria-label="Ver detalle de Centro de IA">
+    <p>Planificá y programá las publicaciones mes a mes. Fotos, carruseles, reels e historias, y se publican solas a su hora.</p>
+  </a>
+  <a class="mod-card" style="--glow:var(--orange-light)" data-index="2" href="funciones/centro-de-ia.html" aria-label="Ver detalle de Centro de IA">
     <div class="mod-num">03</div>
     <div class="mod-icon" style="--iconbg:rgba(232,91,30,.18);--iconcolor:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.1 4.5 4.9.7-3.5 3.5.8 5-4.3-2.3-4.3 2.3.8-5-3.5-3.5 4.9-.7z"/></svg></div>
     <h4>Centro de IA</h4>
-    <p>Botones de acción que usan el contexto real de la marca — y ahora también miran las imágenes de tus carruseles.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--cream)" data-index="3" tabindex="0" role="button" aria-label="Ver detalle de Bibliotecas">
+    <p>Las funciones de IA en un lugar: ideas, copys, hooks, carruseles y análisis estratégicos, siempre con el contexto real de tu marca.</p>
+  </a>
+  <a class="mod-card" style="--glow:var(--cream)" data-index="3" href="funciones/bibliotecas.html" aria-label="Ver detalle de Bibliotecas">
     <div class="mod-num">04</div>
     <div class="mod-icon" style="--iconbg:rgba(244,240,170,.16);--iconcolor:var(--cream)"><svg viewBox="0 0 24 24"><path d="M4 4h5.5v16H4z"/><path d="M11.5 4H16a2 2 0 012 2v12a2 2 0 01-2 2h-4.5z"/><path d="M9.5 8h0M9.5 12h0"/></svg></div>
     <h4>Bibliotecas</h4>
     <p>Banco de Ideas y Biblioteca de Copys: todo reutilizable y filtrable por marca.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--pink)" data-index="4" tabindex="0" role="button" aria-label="Ver detalle de Producción">
+  </a>
+  <a class="mod-card" style="--glow:var(--pink)" data-index="4" href="funciones/produccion.html" aria-label="Ver detalle de Producción">
     <div class="mod-num">05</div>
     <div class="mod-icon" style="--iconbg:rgba(214,135,183,.18);--iconcolor:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
     <h4>Producción</h4>
-    <p>Tablero de tareas del equipo: Pendiente, En curso, Bloqueada, Hecha — con fecha límite y responsable.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--orange-light)" data-index="5" tabindex="0" role="button" aria-label="Ver detalle de Archivos">
+    <p>Las tareas del equipo por publicación, en un tablero tipo Trello con checklist y comentarios.</p>
+  </a>
+  <a class="mod-card" style="--glow:var(--orange-light)" data-index="5" href="funciones/archivos.html" aria-label="Ver detalle de Archivos">
     <div class="mod-num">06</div>
     <div class="mod-icon" style="--iconbg:rgba(232,91,30,.18);--iconcolor:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 016.5 4h4l2 2.5H19a2 2 0 012 2v9a2.5 2.5 0 01-2.5 2.5h-12A2.5 2.5 0 014 17.5z"/></svg></div>
     <h4>Archivos</h4>
-    <p>Funciona como un Drive: carpetas, espacio de agencia y notas buscables.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--cream)" data-index="6" tabindex="0" role="button" aria-label="Ver detalle de Aprobaciones">
+    <p>Toda tu multimedia y tus notas, por marca. Con carpetas, links de Drive y documentos como en Word.</p>
+  </a>
+  <a class="mod-card" style="--glow:var(--cream)" data-index="6" href="funciones/aprobaciones.html" aria-label="Ver detalle de Aprobaciones">
     <div class="mod-num">07</div>
     <div class="mod-icon" style="--iconbg:rgba(244,240,170,.16);--iconcolor:var(--cream)"><svg viewBox="0 0 24 24"><path d="M9 12.5l2.2 2.2L16 9.5"/><circle cx="12" cy="12" r="9.2"/></svg></div>
     <h4>Aprobaciones</h4>
-    <p>En revisión, Aprobadas, Rechazadas con motivo — y una vista simplificada para el cliente final.</p>
-  </div>
-  <div class="mod-card" style="--glow:var(--violet-light)" data-index="7" tabindex="0" role="button" aria-label="Ver detalle de Métricas reales de Instagram">
+    <p>Tu cliente aprueba o pide cambios desde un link, sin cuenta y sin WhatsApp. Todo queda registrado.</p>
+  </a>
+  <a class="mod-card" style="--glow:var(--violet-light)" data-index="7" href="funciones/metricas.html" aria-label="Ver detalle de Métricas reales de Instagram">
     <div class="mod-num">08</div>
     <div class="mod-icon" style="--iconbg:rgba(92,27,87,.25);--iconcolor:var(--violet-light)"><svg viewBox="0 0 24 24"><path d="M4 19V10M11 19V5M18 19v-7"/><path d="M3 19h18"/></svg></div>
     <h4>Métricas reales de Instagram</h4>
-    <p>Impresiones, alcance, interacciones y engagement, con evolución diaria medida en automático.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--pink)" data-index="8" tabindex="0" role="button" aria-label="Ver detalle de IA de Métricas">
+    <p>Visualizaciones, alcance e interacciones de Instagram, con los mismos números que Meta Business Suite.</p>
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--pink)" data-index="8" href="funciones/ia-metricas.html" aria-label="Ver detalle de IA de Métricas">
     <div class="mod-num">09</div>
     <div class="mod-icon" style="--iconbg:rgba(214,135,183,.18);--iconcolor:var(--pink)"><svg viewBox="0 0 24 24"><path d="M4 4h16v13.5H8.5L4 21z"/><path d="M8 9h8M8 12.5h5"/></svg></div>
     <h4>IA de Métricas</h4>
-    <p>La IA analiza los números y te dice qué funciona, qué no, y qué oportunidades hay.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--orange-light)" data-index="9" tabindex="0" role="button" aria-label="Ver detalle de Automatizaciones">
+    <p>La IA interpreta tus números en lenguaje claro: qué funciona, qué no y qué hacer. También analiza tus campañas pagas.</p>
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--orange-light)" data-index="9" href="funciones/notificaciones.html" aria-label="Ver detalle de Automatizaciones">
     <div class="mod-num">10</div>
-    <div class="mod-icon" style="--iconbg:rgba(232,91,30,.18);--iconcolor:var(--orange-light)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
-    <h4>Automatizaciones</h4>
+    <div class="mod-icon" style="--iconbg:rgba(232,91,30,.18);--iconcolor:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 00-5 5v3.5c0 1-.4 2-1.2 2.7L4 16h16l-1.8-1.8c-.8-.7-1.2-1.7-1.2-2.7V8a5 5 0 00-5-5z"/><path d="M9.5 19a2.5 2.5 0 005 0"/></svg></div>
+    <h4>Notificaciones</h4>
     <p>Publica lo programado, mide métricas, arma informes — y ahora también te avisa lo que necesita tu atención.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--violet-light)" data-index="10" tabindex="0" role="button" aria-label="Ver detalle de Estrategia">
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--violet-light)" data-index="10" href="funciones/estrategia.html" aria-label="Ver detalle de Estrategia">
     <div class="mod-num">11</div>
     <div class="mod-icon" style="--iconbg:rgba(92,27,87,.25);--iconcolor:var(--violet-light)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
     <h4>Estrategia</h4>
     <p>El plan general de la marca: objetivo, público, tono y pilares de contenido.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--pink)" data-index="11" tabindex="0" role="button" aria-label="Ver detalle de Vista previa de Instagram">
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--pink)" data-index="11" href="funciones/vista-previa-instagram.html" aria-label="Ver detalle de Vista previa de Instagram">
     <div class="mod-num">12</div>
     <div class="mod-icon" style="--iconbg:rgba(214,135,183,.18);--iconcolor:var(--pink)"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 7h4M10 11h4M10 15h2"/></svg></div>
     <h4>Vista previa de Instagram</h4>
     <p>Previsualizá cómo se va a ver el feed antes de publicar nada.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--orange-light)" data-index="12" tabindex="0" role="button" aria-label="Ver detalle de Campañas">
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--orange-light)" data-index="12" href="funciones/campanas.html" aria-label="Ver detalle de Campañas">
     <div class="mod-num">13</div>
     <div class="mod-icon" style="--iconbg:rgba(232,91,30,.18);--iconcolor:var(--orange-light)"><svg viewBox="0 0 24 24"><path d="M3 10v4a1 1 0 001 1h2l4 4V5L6 9H4a1 1 0 00-1 1z"/><path d="M15 8.5a4 4 0 010 7"/></svg></div>
     <h4>Campañas</h4>
     <p>Armá campañas completas con varias publicaciones coordinadas entre sí.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--cream)" data-index="13" tabindex="0" role="button" aria-label="Ver detalle de Reuniones">
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--cream)" data-index="13" href="funciones/reuniones.html" aria-label="Ver detalle de Reuniones">
     <div class="mod-num">14</div>
     <div class="mod-icon" style="--iconbg:rgba(244,240,170,.16);--iconcolor:var(--cream)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18"/><circle cx="9" cy="14" r="1.6"/><path d="M6.5 18c0-1.6 1.1-2.6 2.5-2.6s2.5 1 2.5 2.6"/></svg></div>
     <h4>Reuniones</h4>
-    <p>Agendá y llevá registro de las reuniones con cada cliente.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--violet-light)" data-index="14" tabindex="0" role="button" aria-label="Ver detalle de Informe mensual">
+    <p>Agendá reuniones presenciales o virtuales, también recurrentes, y mirá en el mismo lugar los eventos de tu Google Calendar.</p>
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--violet-light)" data-index="14" href="funciones/informe-mensual.html" aria-label="Ver detalle de Informe mensual">
     <div class="mod-num">15</div>
     <div class="mod-icon" style="--iconbg:rgba(92,27,87,.25);--iconcolor:var(--violet-light)"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12h6M9 15h6M9 9h3"/></svg></div>
     <h4>Informe mensual</h4>
-    <p>El informe general de cada marca, generado solo el día 1 de cada mes, listo para el cliente.</p>
-  </div>
-  <div class="mod-card mod-extra" style="--glow:var(--pink)" data-index="15" tabindex="0" role="button" aria-label="Ver detalle de Contabilidad">
+    <p>Informes específicos de cada marca, en PDF y con la marca de tu agencia.</p>
+  </a>
+  <a class="mod-card mod-extra" style="--glow:var(--pink)" data-index="15" href="funciones/contabilidad.html" aria-label="Ver detalle de Contabilidad">
     <div class="mod-num">16</div>
     <div class="mod-icon" style="--iconbg:rgba(214,135,183,.18);--iconcolor:var(--pink)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.4 1.2-2.2 2.5-2.2s2.5.7 2.5 1.8-1 1.6-2.5 1.9-2.5.8-2.5 1.9 1.1 1.8 2.5 1.8 2.5-.8 2.5-2.2"/></svg></div>
     <h4>Contabilidad</h4>
     <p>No solo cuánto te tienen que pagar — también en qué se te va la plata y qué cliente realmente te conviene.</p>
-  </div>
+  </a>
 </div>
 <div class="mod-showmore-wrap">
   <button type="button" class="btn-secondary" id="modShowMoreBtn">Ver todos los módulos</button>
 </div>
   </div>
 </section>
+-->
 <div class="mod-modal-overlay" id="modModal">
   <div class="mod-modal">
     <button class="mod-modal-close" id="modModalClose" aria-label="Cerrar">✕</button>
@@ -380,7 +731,7 @@
 <div class="steps">
   <div class="step reveal"><div class="step-num">1</div><div class="step-body"><h4>Te registrás</h4><p>Entrás con tu email o con Google. Las contraseñas las maneja un proveedor de identidad seguro, sin que tengas que ocuparte de eso.</p></div></div>
   <div class="step reveal"><div class="step-num">2</div><div class="step-body"><h4>Creás tu agencia</h4><p>Armás tu espacio de trabajo y quedás automáticamente como Administrador, con control total sobre equipo, marcas y configuración.</p></div></div>
-  <div class="step reveal"><div class="step-num">3</div><div class="step-body"><h4>Cargás tus marcas</h4><p>Agregás tus clientes con rubro, contacto, redes, paleta de colores y tono de comunicación.</p></div></div>
+  <div class="step reveal"><div class="step-num">3</div><div class="step-body"><h4>Cargás tus marcas</h4><p>Agregás tus clientes con rubro, contacto, redes, paleta de colores y tono de comunicación — a mano, una por una, o importándolas desde Excel, CSV o PDF.</p></div></div>
   <div class="step reveal"><div class="step-num">4</div><div class="step-body"><h4>Definís la estrategia</h4><p>Para cada marca cargás objetivo, público, tono y pilares de contenido — la base que después alimenta a la IA.</p></div></div>
   <div class="step reveal"><div class="step-num">5</div><div class="step-body"><h4>Invitás a tu equipo</h4><p>Sumás a tu gente con el rol que corresponda: community manager, diseñador, copywriter, analista o cliente.</p></div></div>
 </div>
@@ -410,7 +761,7 @@
     <h4>Analista</h4><p>Sigue las métricas reales y arma los informes mensuales de cada marca.</p>
   </div>
   <div class="role-card" data-index="5" tabindex="0" role="button" aria-label="Ver detalle de Cliente">
-    <h4>Cliente</h4><p>Entra a su portal simplificado y aprueba o rechaza sin ver el resto de la agencia.</p>
+    <h4>Cliente</h4><p>Ve solo lo de su marca: aprueba o pide cambios y sigue sus informes. También puede hacerlo desde un link, sin cuenta.</p>
   </div>
 </div>
   </div>
@@ -480,7 +831,7 @@
 <div class="team-grid reveal-stagger" id="teamGrid">
   <a class="team-card" href="https://www.instagram.com/emilialupidi11/" target="_blank" rel="noopener" aria-label="Ver Instagram de Emilia Lupidi">
     <div class="team-photo-wrap">
-      <img src="imagenes/equipo/emilia.png" alt="Foto de Emilia Lupidi">
+      <img src="imagenes/equipo/emilia-2026.jpg?v=2" alt="Foto de Emilia Lupidi">
       <div class="team-social"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5.6.2 1 .5 1.5.9.4.4.7.9.9 1.5.2.4.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4-.2.6-.5 1-.9 1.5-.4.4-.9.7-1.5.9-.4.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5-.6-.2-1-.5-1.5-.9-.4-.4-.7-.9-.9-1.5-.2-.4-.4-1.2-.5-2.4-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4.2-.6.5-1 .9-1.5.4-.4.9-.7 1.5-.9.4-.2 1.2-.4 2.4-.5 1.3-.1 1.7-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2.1 5 0 5.9 0 7.2 0 8.4 0 8.8 0 12s0 3.6.1 4.8c.1 1.3.2 2.2.5 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.4 3 .5C8.3 24 8.7 24 12 24s3.6 0 4.8-.1c1.3-.1 2.2-.2 3-.5.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.4-1.7.5-3 .1-1.2.1-1.6.1-4.8s0-3.6-.1-4.8c-.1-1.3-.2-2.2-.5-3-.3-.8-.7-1.5-1.4-2.2C21.3 1.1 20.6.7 19.8.4c-.8-.3-1.7-.4-3-.5C15.6 0 15.2 0 12 0z"/><path d="M12 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8z"/><circle cx="18.4" cy="5.6" r="1.4"/></svg></div>
     </div>
     <div class="team-info">
@@ -491,7 +842,7 @@
   </a>
   <a class="team-card" href="https://www.instagram.com/martigagliesi/" target="_blank" rel="noopener" aria-label="Ver Instagram de Martina Gagliesi">
     <div class="team-photo-wrap">
-      <img src="imagenes/equipo/martina.png" alt="Foto de Martina Gagliesi">
+      <img src="imagenes/equipo/martina-2026.jpg?v=2" alt="Foto de Martina Gagliesi">
       <div class="team-social"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5.6.2 1 .5 1.5.9.4.4.7.9.9 1.5.2.4.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4-.2.6-.5 1-.9 1.5-.4.4-.9.7-1.5.9-.4.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5-.6-.2-1-.5-1.5-.9-.4-.4-.7-.9-.9-1.5-.2-.4-.4-1.2-.5-2.4-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4.2-.6.5-1 .9-1.5.4-.4.9-.7 1.5-.9.4-.2 1.2-.4 2.4-.5 1.3-.1 1.7-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2.1 5 0 5.9 0 7.2 0 8.4 0 8.8 0 12s0 3.6.1 4.8c.1 1.3.2 2.2.5 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.4 3 .5C8.3 24 8.7 24 12 24s3.6 0 4.8-.1c1.3-.1 2.2-.2 3-.5.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.4-1.7.5-3 .1-1.2.1-1.6.1-4.8s0-3.6-.1-4.8c-.1-1.3-.2-2.2-.5-3-.3-.8-.7-1.5-1.4-2.2C21.3 1.1 20.6.7 19.8.4c-.8-.3-1.7-.4-3-.5C15.6 0 15.2 0 12 0z"/><path d="M12 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8z"/><circle cx="18.4" cy="5.6" r="1.4"/></svg></div>
     </div>
     <div class="team-info">
@@ -502,7 +853,7 @@
   </a>
   <a class="team-card" href="https://www.instagram.com/maxi_bertaina/" target="_blank" rel="noopener" aria-label="Ver Instagram de Máximo Bertaina">
     <div class="team-photo-wrap">
-      <img src="imagenes/equipo/maxi.jpeg" alt="Foto de Máximo Bertaina">
+      <img src="imagenes/equipo/maxi-2026.jpg" alt="Foto de Máximo Bertaina">
       <div class="team-social"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5.6.2 1 .5 1.5.9.4.4.7.9.9 1.5.2.4.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4-.2.6-.5 1-.9 1.5-.4.4-.9.7-1.5.9-.4.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5-.6-.2-1-.5-1.5-.9-.4-.4-.7-.9-.9-1.5-.2-.4-.4-1.2-.5-2.4-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4.2-.6.5-1 .9-1.5.4-.4.9-.7 1.5-.9.4-.2 1.2-.4 2.4-.5 1.3-.1 1.7-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2.1 5 0 5.9 0 7.2 0 8.4 0 8.8 0 12s0 3.6.1 4.8c.1 1.3.2 2.2.5 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.4 3 .5C8.3 24 8.7 24 12 24s3.6 0 4.8-.1c1.3-.1 2.2-.2 3-.5.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.4-1.7.5-3 .1-1.2.1-1.6.1-4.8s0-3.6-.1-4.8c-.1-1.3-.2-2.2-.5-3-.3-.8-.7-1.5-1.4-2.2C21.3 1.1 20.6.7 19.8.4c-.8-.3-1.7-.4-3-.5C15.6 0 15.2 0 12 0z"/><path d="M12 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8z"/><circle cx="18.4" cy="5.6" r="1.4"/></svg></div>
     </div>
     <div class="team-info">
@@ -513,7 +864,7 @@
   </a>
   <a class="team-card" href="https://www.instagram.com/ayrton_dingo/" target="_blank" rel="noopener" aria-label="Ver Instagram de Ayrton Peralta">
     <div class="team-photo-wrap">
-      <img src="imagenes/equipo/capi.png" alt="Foto de Ayrton Peralta">
+      <img src="imagenes/equipo/ayrton-2026.jpg?v=2" alt="Foto de Ayrton Peralta">
       <div class="team-social"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5.6.2 1 .5 1.5.9.4.4.7.9.9 1.5.2.4.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4-.2.6-.5 1-.9 1.5-.4.4-.9.7-1.5.9-.4.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5-.6-.2-1-.5-1.5-.9-.4-.4-.7-.9-.9-1.5-.2-.4-.4-1.2-.5-2.4-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4.2-.6.5-1 .9-1.5.4-.4.9-.7 1.5-.9.4-.2 1.2-.4 2.4-.5 1.3-.1 1.7-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2.1 5 0 5.9 0 7.2 0 8.4 0 8.8 0 12s0 3.6.1 4.8c.1 1.3.2 2.2.5 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.4 3 .5C8.3 24 8.7 24 12 24s3.6 0 4.8-.1c1.3-.1 2.2-.2 3-.5.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.4-1.7.5-3 .1-1.2.1-1.6.1-4.8s0-3.6-.1-4.8c-.1-1.3-.2-2.2-.5-3-.3-.8-.7-1.5-1.4-2.2C21.3 1.1 20.6.7 19.8.4c-.8-.3-1.7-.4-3-.5C15.6 0 15.2 0 12 0z"/><path d="M12 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8z"/><circle cx="18.4" cy="5.6" r="1.4"/></svg></div>
     </div>
     <div class="team-info">
@@ -642,7 +993,8 @@
     </button>
     <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
       <div class="faq-a-inner" itemprop="text">
-        Escribinos a <a href="mailto:soporte@contentos.com.ar?subject=Borrar%20mis%20datos">soporte@contentos.com.ar</a> con el asunto «Borrar mis datos». Respondemos la solicitud dentro de los <strong>5 días hábiles</strong> y completamos la eliminación en un plazo máximo de <strong>30 días</strong>, salvo la información que estemos obligados a conservar por ley.
+        Podés hacerlo vos mismo desde <strong>Configuración → Mis datos</strong>: ahí descargás tu información o pedís la baja de tu cuenta. Si eliminás una marca o una agencia, se puede recuperar durante 30 días pidiéndolo a soporte.
+        <br><br>Para una baja completa, escribinos a <a href="mailto:soporte@contentos.com.ar?subject=Borrar%20mis%20datos">soporte@contentos.com.ar</a> con el asunto «Borrar mis datos». Respondemos la solicitud dentro de los <strong>5 días hábiles</strong> y completamos la eliminación en un plazo máximo de <strong>30 días</strong>, salvo la información que estemos obligados a conservar por ley.
         <br><br>La eliminación puede incluir:
         <ul>
           <li>Tu cuenta de usuario.</li>
@@ -655,6 +1007,22 @@
         </ul>
         <br>El procedimiento completo está en <a href="eliminar-datos.html">Eliminación de datos</a>.
       </div>
+    </div>
+  </div>
+  <div class="faq-item" data-i="6" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <button class="faq-q" aria-expanded="false">
+      <span itemprop="name">¿Funciona en el celular?</span><span class="faq-icon"></span>
+    </button>
+    <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+      <div class="faq-a-inner" itemprop="text">Sí. ContentOS se adapta al celular y se puede instalar como app en el celular o la computadora, sin pasar por las tiendas.</div>
+    </div>
+  </div>
+  <div class="faq-item" data-i="8" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <button class="faq-q" aria-expanded="false">
+      <span itemprop="name">¿Mis clientes tienen que crear una cuenta?</span><span class="faq-icon"></span>
+    </button>
+    <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+      <div class="faq-a-inner" itemprop="text">No. Reciben un link, ven el contenido de su marca y aprueban o piden cambios con su nombre.</div>
     </div>
   </div>
 </div>
@@ -716,6 +1084,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=8"></script>
+<script src="script.js?v=16"></script>
 </body>
 </html>
